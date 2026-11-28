@@ -11,7 +11,7 @@
     "resumo": "Fatto é um agente para professores de matemática que lê a resolução de cada aluno na prova, encontra a habilidade-raiz por trás de cada erro e transforma isso em aulas planejadas para a turma real."
   },
   "geracao": {
-    "horario": "2026-11-28T19:52:26.974Z",
+    "horario": "2026-11-28T19:55:02.435Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
@@ -61,9 +61,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 1,
+          "espera_ms": 2,
           "preparo_ms": 0,
-          "execucao_ms": 3002
+          "execucao_ms": 2994
         },
         "parou_em": null,
         "erro": null
@@ -73,9 +73,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 1,
+          "espera_ms": 5,
           "preparo_ms": 0,
-          "execucao_ms": 4019
+          "execucao_ms": 4301
         },
         "parou_em": null,
         "erro": null
@@ -97,9 +97,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 1,
+          "espera_ms": 6,
           "preparo_ms": 0,
-          "execucao_ms": 2224
+          "execucao_ms": 2441
         },
         "parou_em": null,
         "erro": null
@@ -131,7 +131,7 @@
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 71
+          "execucao_ms": 114
         },
         "parou_em": null,
         "erro": null
@@ -232,7 +232,7 @@
     },
     "fluxo": {
       "estado": "falhou",
-      "erro": "Não foi encontrada opção para criar turma nas telas abertas."
+      "erro": "11 de 15 passos funcionaram; o passo 3 falhou: Não foi encontrada opção para criar turma nas telas abertas."
     },
     "ia": {
       "estado": "verificado"
@@ -1507,7 +1507,7 @@
           "conferida": "script"
         }
       ],
-      "valor": "HTTP 200 em 537 ms"
+      "valor": "HTTP 200 em 329 ms"
     },
     {
       "tipo": "passo",

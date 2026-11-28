@@ -11,7 +11,7 @@
     "resumo": "epidemIA prevê casos de arboviroses nas próximas semanas para a vigilância e as farmácias agirem antes do pico."
   },
   "geracao": {
-    "horario": "2026-11-28T19:38:26.487Z",
+    "horario": "2026-11-28T19:55:02.435Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
@@ -61,9 +61,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4,
+          "espera_ms": 2,
           "preparo_ms": 0,
-          "execucao_ms": 2543
+          "execucao_ms": 2382
         },
         "parou_em": null,
         "erro": null
@@ -73,9 +73,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4128,
+          "espera_ms": 7,
           "preparo_ms": 0,
-          "execucao_ms": 15082
+          "execucao_ms": 4573
         },
         "parou_em": null,
         "erro": null
@@ -97,9 +97,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4333,
+          "espera_ms": 7,
           "preparo_ms": 0,
-          "execucao_ms": 2001
+          "execucao_ms": 1881
         },
         "parou_em": null,
         "erro": null
@@ -129,9 +129,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 3030,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 1255
+          "execucao_ms": 411
         },
         "parou_em": null,
         "erro": null
@@ -232,7 +232,7 @@
     },
     "fluxo": {
       "estado": "falhou",
-      "erro": "Erro inesperado."
+      "erro": "9 de 16 passos funcionaram; o passo 10 falhou: Erro inesperado."
     },
     "ia": {
       "estado": "verificado"
@@ -1379,7 +1379,7 @@
           "conferida": "script"
         }
       ],
-      "valor": "HTTP 200 em 312 ms"
+      "valor": "HTTP 200 em 314 ms"
     },
     {
       "tipo": "passo",

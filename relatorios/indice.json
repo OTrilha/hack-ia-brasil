@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T19:52:26.975Z",
+  "gerado_em": "2026-11-28T19:55:02.436Z",
   "modo": "final",
   "equipes": [
     {
@@ -31,7 +31,7 @@
       "nome": "cuidaAI",
       "track": "Saúde",
       "modo": "final",
-      "horario": "2026-11-28T19:38:26.479Z",
+      "horario": "2026-11-28T19:55:02.433Z",
       "resumo": {
         "deploy": {
           "estado": "verificado"
@@ -42,7 +42,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "Nenhuma lista dos choques apareceu ao rolar a página até o fim nem ao clicar no cartão."
+          "erro": "10 de 17 passos funcionaram; o passo 3 falhou: Nenhuma lista dos choques apareceu ao rolar a página até o fim nem ao clicar no cartão."
         },
         "ia": {
           "estado": "verificado"
@@ -82,7 +82,7 @@
       "nome": "epidemIA",
       "track": "Saúde",
       "modo": "final",
-      "horario": "2026-11-28T19:38:26.487Z",
+      "horario": "2026-11-28T19:55:02.435Z",
       "resumo": {
         "deploy": {
           "estado": "verificado"
@@ -93,7 +93,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "Erro inesperado."
+          "erro": "9 de 16 passos funcionaram; o passo 10 falhou: Erro inesperado."
         },
         "ia": {
           "estado": "verificado"
@@ -107,7 +107,7 @@
       "nome": "Fatto",
       "track": "Educação",
       "modo": "final",
-      "horario": "2026-11-28T19:52:26.974Z",
+      "horario": "2026-11-28T19:55:02.435Z",
       "resumo": {
         "deploy": {
           "estado": "verificado"
@@ -118,7 +118,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "Não foi encontrada opção para criar turma nas telas abertas."
+          "erro": "11 de 15 passos funcionaram; o passo 3 falhou: Não foi encontrada opção para criar turma nas telas abertas."
         },
         "ia": {
           "estado": "verificado"
@@ -132,7 +132,7 @@
       "nome": "Gabriela Filgueiras",
       "track": "Educação",
       "modo": "final",
-      "horario": "2026-11-28T19:38:26.484Z",
+      "horario": "2026-11-28T19:55:02.434Z",
       "resumo": {
         "deploy": {
           "estado": "nao_informado"
@@ -142,7 +142,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "Nenhuma nova explicação da parte marcada apareceu; o app estava em modo demonstração."
+          "erro": "7 de 8 passos funcionaram; o passo 8 falhou: Nenhuma nova explicação da parte marcada apareceu; o app estava em modo demonstração."
         },
         "ia": {
           "estado": "verificado"
@@ -334,7 +334,7 @@
       "nome": "Rastro",
       "track": "Segurança",
       "modo": "final",
-      "horario": "2026-11-28T19:52:26.974Z",
+      "horario": "2026-11-28T19:55:02.434Z",
       "resumo": {
         "deploy": {
           "estado": "verificado"
@@ -345,7 +345,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "\"Cofre recusou: no modo real, o extrato só sai do cofre do P3 (rastro.hub.cofre.abrir)\""
+          "erro": "7 de 8 passos funcionaram; o passo 7 falhou: \"Cofre recusou: no modo real, o extrato só sai do cofre do P3 (rastro.hub.cofre.abrir)\""
         },
         "ia": {
           "estado": "verificado"
@@ -359,7 +359,7 @@
       "nome": "Repasse",
       "track": "Saúde",
       "modo": "final",
-      "horario": "2026-11-28T19:38:26.488Z",
+      "horario": "2026-11-28T19:55:02.436Z",
       "resumo": {
         "deploy": {
           "estado": "verificado"
@@ -370,7 +370,7 @@
         },
         "fluxo": {
           "estado": "falhou",
-          "erro": "A tela mostrou \"Paciente leito 3 não encontrado\" e \"Abrindo o prontuário…\"."
+          "erro": "11 de 13 passos funcionaram; o passo 6 falhou: A tela mostrou \"Paciente leito 3 não encontrado\" e \"Abrindo o prontuário…\"."
         },
         "ia": {
           "estado": "verificado"

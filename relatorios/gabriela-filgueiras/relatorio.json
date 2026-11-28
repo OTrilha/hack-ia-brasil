@@ -11,7 +11,7 @@
     "resumo": "AtenaIA é uma plataforma de estudo com IA para alunos do ensino médio. Ela faz uma triagem do perfil e do momento do aluno e depois explica o conteúdo numa lousa interativa, onde ele marca o trecho que não entendeu e a IA refaz a explicação só daquele ponto."
   },
   "geracao": {
-    "horario": "2026-11-28T19:38:26.484Z",
+    "horario": "2026-11-28T19:55:02.434Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
@@ -61,9 +61,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 1,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 2151
+          "execucao_ms": 2385
         },
         "parou_em": null,
         "erro": null
@@ -73,9 +73,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 2,
+          "espera_ms": 1,
           "preparo_ms": 0,
-          "execucao_ms": 1
+          "execucao_ms": 0
         },
         "parou_em": null,
         "erro": null
@@ -97,9 +97,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 2419,
+          "espera_ms": 1,
           "preparo_ms": 0,
-          "execucao_ms": 1908
+          "execucao_ms": 1841
         },
         "parou_em": null,
         "erro": null
@@ -129,9 +129,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4731,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 73
+          "execucao_ms": 43
         },
         "parou_em": null,
         "erro": null
@@ -231,7 +231,7 @@
     },
     "fluxo": {
       "estado": "falhou",
-      "erro": "Nenhuma nova explicação da parte marcada apareceu; o app estava em modo demonstração."
+      "erro": "7 de 8 passos funcionaram; o passo 8 falhou: Nenhuma nova explicação da parte marcada apareceu; o app estava em modo demonstração."
     },
     "ia": {
       "estado": "verificado"

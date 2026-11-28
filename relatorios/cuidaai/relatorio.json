@@ -11,7 +11,7 @@
     "resumo": "cuidAI, um app em Streamlit com IA (Gemini) feito para o Hack IA Brasil (eixo Saúde): mostra a carga semanal de quem cuida de filhos e pais idosos, transforma isso em pedidos de ajuda concretos e testa o guia de passagem com um \"substituto simulado\" antes de entregar a tarefa a outra pessoa."
   },
   "geracao": {
-    "horario": "2026-11-28T19:38:26.479Z",
+    "horario": "2026-11-28T19:55:02.433Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
@@ -61,9 +61,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 3,
+          "espera_ms": 1,
           "preparo_ms": 0,
-          "execucao_ms": 2626
+          "execucao_ms": 2400
         },
         "parou_em": null,
         "erro": null
@@ -73,9 +73,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 2508,
+          "espera_ms": 2,
           "preparo_ms": 0,
-          "execucao_ms": 16199
+          "execucao_ms": 4080
         },
         "parou_em": null,
         "erro": null
@@ -97,9 +97,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 2625,
+          "espera_ms": 3,
           "preparo_ms": 0,
-          "execucao_ms": 1883
+          "execucao_ms": 1788
         },
         "parou_em": null,
         "erro": null
@@ -129,9 +129,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4583,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 86
+          "execucao_ms": 53
         },
         "parou_em": null,
         "erro": null
@@ -232,7 +232,7 @@
     },
     "fluxo": {
       "estado": "falhou",
-      "erro": "Nenhuma lista dos choques apareceu ao rolar a página até o fim nem ao clicar no cartão."
+      "erro": "10 de 17 passos funcionaram; o passo 3 falhou: Nenhuma lista dos choques apareceu ao rolar a página até o fim nem ao clicar no cartão."
     },
     "ia": {
       "estado": "verificado"
@@ -1610,7 +1610,7 @@
           "conferida": "script"
         }
       ],
-      "valor": "HTTP 200 em 315 ms"
+      "valor": "HTTP 200 em 355 ms"
     },
     {
       "tipo": "passo",

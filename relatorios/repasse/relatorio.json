@@ -11,7 +11,7 @@
     "resumo": "Um agente de IA, integrado ao prontuário que o hospital já usa, que escuta o enfermeiro durante a evolução e a passagem de plantão, gera o resumo e, depois que ele confirma, envia para quem assume o turno. Isso reduz as falhas que fazem hospitais privados perderem dinheiro com altas atrasadas e perdas no faturamento."
   },
   "geracao": {
-    "horario": "2026-11-28T19:38:26.488Z",
+    "horario": "2026-11-28T19:55:02.436Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
@@ -61,9 +61,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 5,
+          "espera_ms": 2,
           "preparo_ms": 0,
-          "execucao_ms": 2548
+          "execucao_ms": 2391
         },
         "parou_em": null,
         "erro": null
@@ -73,9 +73,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 6075,
+          "espera_ms": 8,
           "preparo_ms": 0,
-          "execucao_ms": 13632
+          "execucao_ms": 4377
         },
         "parou_em": null,
         "erro": null
@@ -97,9 +97,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 6141,
+          "espera_ms": 9,
           "preparo_ms": 0,
-          "execucao_ms": 1793
+          "execucao_ms": 1831
         },
         "parou_em": null,
         "erro": null
@@ -129,9 +129,9 @@
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 1844,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 217
+          "execucao_ms": 68
         },
         "parou_em": null,
         "erro": null
@@ -232,7 +232,7 @@
     },
     "fluxo": {
       "estado": "falhou",
-      "erro": "A tela mostrou \"Paciente leito 3 não encontrado\" e \"Abrindo o prontuário…\"."
+      "erro": "11 de 13 passos funcionaram; o passo 6 falhou: A tela mostrou \"Paciente leito 3 não encontrado\" e \"Abrindo o prontuário…\"."
     },
     "ia": {
       "estado": "verificado"
@@ -1422,7 +1422,7 @@
           "conferida": "script"
         }
       ],
-      "valor": "HTTP 200 em 294 ms"
+      "valor": "HTTP 200 em 411 ms"
     },
     {
       "tipo": "passo",
