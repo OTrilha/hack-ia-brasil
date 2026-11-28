@@ -139,96 +139,608 @@ td .detalhe { display: block; color: var(--texto-3); font-size: 0.85em; }
 <h1>dyssolution</h1>
 <p class="resumo-linha">&quot;Para que nenhuma criança passe anos achando que o problema é ela, quando só precisava ser vista a tempo.&quot;</p>
 <p class="ligacoes"><a class="" href="https://github.com/lucasrabay/dyssolution" target="_blank" rel="noopener noreferrer">Repositório</a><span>Demo: não informado</span><a class="" href="https://drive.google.com/drive/u/0/folders/1i0eM_zYUZWiYNRIg1mP4gTBoJHKKoNXo" target="_blank" rel="noopener noreferrer">Vídeo do pitch</a></p>
-<p class="geracao">final · gerado em 28/11, 16:38 (Brasília) · commit não identificado</p>
+<p class="geracao">final · gerado em 28/11, 17:06 (Brasília) · <a class="" href="https://github.com/lucasrabay/dyssolution/commit/842d1746d402f7ea648bd390a3e9c42d6489ebec" target="_blank" rel="noopener noreferrer">commit 842d1746d4</a> · enviado em 28/11, 15:46</p>
 </header>
-<section class="quadros" aria-label="Resumo"><div class="quadro"><h3>Deploy</h3><span class="estado"><span class="marcador" aria-hidden="true">–</span>não informado</span></div><div class="quadro"><h3>Build</h3><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span><span class="detalhe">a etapa Build não terminou</span></div><div class="quadro"><h3>Fluxo principal</h3><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span><span class="detalhe">a etapa Teste de uso: conferência não terminou</span></div><div class="quadro"><h3>IA no código</h3><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span><span class="detalhe">a etapa Leitura do código: conferência não terminou</span></div></section>
+<section class="quadros" aria-label="Resumo"><div class="quadro"><h3>Deploy</h3><span class="estado"><span class="marcador" aria-hidden="true">–</span>não informado</span></div><div class="quadro"><h3>Build</h3><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></div><div class="quadro"><h3>Fluxo principal</h3><span class="estado"><span class="marcador" aria-hidden="true">✕</span>falhou</span><span class="detalhe">9 de 10 passos funcionaram; o passo 1 falhou: Error: ENOENT: no such file or directory, watch &#39;/projeto/apps/api/.env&#39;</span></div><div class="quadro"><h3>IA no código</h3><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></div></section>
 <section class="achados" aria-label="Resumo do que foi encontrado">
 <h2>Resumo</h2>
-<p class="texto">A equipe não informou um deploy. O teste de uso não foi feito: a etapa Teste de uso: conferência não terminou.</p><p class="texto">A pesquisa na web encontrou 5 projetos parecidos: Lexplore (Lexplore School / Lexplore Home), EyeLearn, DyutiPath, AKSHAR e Aprendizagem Guiada.</p>
+<p class="texto">A equipe não informou um deploy; o projeto foi instalado em container a partir do repositório e não abre página web. No teste de uso, feito pelo terminal, 9 de 10 passos do fluxo principal funcionaram e 1 falhou (passo 1: Error: ENOENT: no such file or directory, watch &#39;/projeto/apps/api/.env&#39;). Das 20 declarações que a equipe faz sobre o projeto, o código confirma 16 e confirma em parte 4. O código chama modelos de MediaPipe (modelo local no navegador) e WebGazer (modelo local no navegador).</p><p class="texto">A pesquisa na web encontrou 5 projetos parecidos: Lexplore, EyeLearn, Akshar Mitra, Lexora e Neuro Vision.</p>
 <h2 class="segundo">Pontos de atenção</h2>
 <p class="vazio">Nenhum ponto de atenção.</p>
 </section>
 <p class="apagado detalhes-titulo">Detalhes e evidências · abra a parte que quiser conferir</p>
 <section class="parte" id="parte-roteiro">
-<details><summary><h2>Roteiro de 2 minutos</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Roteiro de 2 minutos</h2><span class="contagem">10 registros</span></summary>
+<div class="conteudo"><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">00</span>
+<div>
+<h3>No repositório, instale o projeto: npm ci --loglevel=http || npm install --loglevel=http &amp;&amp; npm run build</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Os comandos dos passos seguintes rodam no terminal, na pasta do projeto</dd></div></dl>
+
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">02</span>
+<div>
+<h3>Com a interface do &#96;npm run dev&#96; ainda no ar, rode &#96;node apps/api/src/server.ts&#96; e abra &#96;http://localhost:5273/?sim=1&amp;short=1&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>A API passou a responder e a tela de configuração mostrou sensores, contexto, faixa de idade e ano escolar. As telas foram operadas em Chromium headless por script, com as opções que vêm marcadas.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-11.txt:19</span><details class="trecho"><summary>trecho</summary><pre>[api] listening on http://localhost:8787</pre></details></li><li><span class="mono">log · capturas/uso/comando-11.txt:34</span><details class="trecho"><summary>trecho</summary><pre>Configure antes de entregar o aparelho à pessoa avaliada. O tempo estimado aparece ao lado.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">03</span>
+<div>
+<h3>Clique em &#96;Sessão curta de teste&#96; e em &#96;Continuar (demonstração)&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Passou pela tela de consentimento e chegou à etapa 1, com calibração simulada e dicas para quem vai ler.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-14.txt:5</span><details class="trecho"><summary>trecho</summary><pre>Calibração simulada (sem câmera).</pre></details></li><li><span class="mono">log · capturas/uso/comando-14.txt:7</span><details class="trecho"><summary>trecho</summary><pre>Óculos: se lê bem sem eles, tire-os agora. Se precisa deles para ler, fique com eles.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">04</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar&#96;, aguarde o fim da calibração e abra &#96;Para quem aplica&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Com olhar simulado, a tela mostrou exatidão de 0,1°, precisão de 0,4° e 5 de 5 pontos de conferência.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-18.txt:9</span><details class="trecho"><summary>trecho</summary><pre>Exatidão (erro médio)</pre></details></li><li><span class="mono">log · capturas/uso/comando-18.txt:23</span><details class="trecho"><summary>trecho</summary><pre>Olhar simulado, sem câmera: números de teste, não de uma pessoa.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">05</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar com um texto de aquecimento&#96;, aperte &#96;Enter&#96; no fim de cada tela e responda à pergunta com &#96;2&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Apareceram o texto de aquecimento, um texto em três telas e uma pergunta com três alternativas. No modo simulado não houve fala.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-20.txt:7</span><details class="trecho"><summary>trecho</summary><pre>O que o cachorro tinha na boca?</pre></details></li><li><span class="mono">log · capturas/uso/comando-21.txt:2</span><details class="trecho"><summary>trecho</summary><pre>Muito bem! Você leu todos os textos.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">06</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar&#96; na leitura silenciosa, aperte &#96;Enter&#96; no fim de cada tela e responda à pergunta com &#96;2&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Apareceram o texto em duas telas e uma pergunta com três alternativas.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-21.txt:6</span><details class="trecho"><summary>trecho</summary><pre>Onde o chapéu parou?</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">07</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; para ver a tela final do participante</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>A tela agradece e pede que a pessoa chame o adulto.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-23.txt:3</span><details class="trecho"><summary>trecho</summary><pre>Parabéns, você terminou!</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">08</span>
+<div>
+<h3>Segure o botão &#96;Sou o adulto: continuar&#96; por um segundo e veja o resultado</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>A tela mostrou o aviso de dados simulados, a frase de que não houve indicadores, a orientação e os botões de download. Não mostrou tempos, medidas por linha nem reprodução da leitura.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-24.txt:11</span><details class="trecho"><summary>trecho</summary><pre>Esta leitura não apresentou indicadores associados à dislexia.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">09</span>
+<div>
+<h3>Clique em &#96;Baixar relatório (PDF)&#96;</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Foi baixado um PDF de duas páginas com resultado, medidas e referências, tempo total, tempo por linha e qualidade da medição.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-26.txt:2</span><details class="trecho"><summary>trecho</summary><pre>download: relatorio-triagem-dislexia-2026-11-28.pdf</pre></details></li><li><span class="mono">log · capturas/uso/comando-28.txt:9</span><details class="trecho"><summary>trecho</summary><pre>Relatório de triagem de dislexia</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">10</span>
+<div>
+<h3>Abra &#96;http://localhost:5273/?short=1&#96;, clique em &#96;Começar avaliação&#96; e em &#96;Continuar (demonstração)&#96; para ver a verificação sem simulação</h3>
+
+<dl class="campos"><div><dt>Esperado</dt><dd>Com a câmera sintética do Chromium (sem rosto), a tela mostrou rosto, distância, luz, quadros por segundo e microfone. Pediu que a pessoa olhasse para a tela e manteve &#96;Continuar&#96; desabilitado, com a opção &#96;Continuar mesmo assim&#96;.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-34.txt:18</span><details class="trecho"><summary>trecho</summary><pre>Não encontramos seu rosto. Olhe para a tela.</pre></details></li><li><span class="mono">log · capturas/uso/comando-34.txt:24</span><details class="trecho"><summary>trecho</summary><pre>&#39;BUTTON:button Continuar [desabilitado]&#39;,</pre></details></li></ul>
+</div>
+</article></div>
 </details>
 </section><section class="parte" id="parte-declaracoes">
-<details><summary><h2>Declarações da equipe</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Declarações da equipe</h2><span class="contagem">20 registros</span></summary>
+<div class="conteudo"><p class="contagem">16 confirmadas · 4 parciais</p><article class="bloco">
+<blockquote>“O Dyssolution é um app que roda no navegador e usa a webcam de um notebook comum para acompanhar o olhar e a voz de quem lê um texto curto em português.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:3</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">A câmera é aberta com getUserMedia e processada pelo FaceLandmarker; a voz é medida por nível de energia do microfone, sem reconhecimento de palavras; os textos em português estão em texts.ts.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/camera.ts#L5" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/camera.ts:5</a><details class="trecho"><summary>trecho</summary><pre>return navigator.mediaDevices.getUserMedia({</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:131</a><details class="trecho"><summary>trecho</summary><pre>const result = this.landmarker.detectForVideo(video, timestamp)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L49" target="_blank" rel="noopener noreferrer">apps/web/src/lib/audio/vad.ts:49</a><details class="trecho"><summary>trecho</summary><pre>db = 10 * Math.log10(sum / buf.length + 1e-12)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L110" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/OralReadingModule.tsx:110</a><details class="trecho"><summary>trecho</summary><pre>const vad = await startVad()</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“Ao final, mostra como foi a leitura: o tempo total, o tempo em cada linha, quantas vezes os olhos voltaram e onde a leitura travou.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:3</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">◐</span>parcial</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">✕</span>falhou</span> <span class="detalhe">A tela de resultado não mostrou as medidas. O PDF trouxe tempo total e tempo por linha; não foi encontrada nele a contagem de voltas dos olhos dentro do texto (há &quot;retornos de linha&quot;) nem a indicação de onde a leitura travou.</span></p>
+<p class="obs">O comentário da tela de resultado diz que os detalhes técnicos, incluindo tempos por linha, vão para o relatório em PDF.</p>
+<dl class="campos"><div><dt>Existe</dt><dd>O PDF traz o tempo total e o tempo por linha de cada leitura e, para a leitura silenciosa, o número de fixações e de retornos de linha.</dd></div><div><dt>Falta</dt><dd>A contagem de voltas dos olhos (regressionCount) é calculada, mas não foi encontrada em tela nem no PDF; não foi encontrada marcação de onde a leitura travou. A tela de resultado não mostra os tempos, que ficam no PDF.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfContent.ts#L126" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/pdfContent.ts:126</a><details class="trecho"><summary>trecho</summary><pre>lineTimes(x.lineTimesMs, lang),</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/strings.ts#L274" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/strings.ts:274</a><details class="trecho"><summary>trecho</summary><pre>rpGazeLine: &#39;Leitura silenciosa: {fix} fixações, duração média {ms} ms, {sweeps} retornos de linha</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/analysis/metrics.ts#L114" target="_blank" rel="noopener noreferrer">packages/gaze/src/analysis/metrics.ts:114</a><details class="trecho"><summary>trecho</summary><pre>regressionCount: count(&#39;regression&#39;),</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L3" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/OperatorResult.tsx:3</a><details class="trecho"><summary>trecho</summary><pre>// times per line, measurement quality, referral wording) goes in the PDF</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“o rastreamento do olhar no navegador, com calibração de 13 pontos e o erro da medida mostrado em graus;”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:7</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">CALIBRATION_POINTS tem 13 pontos, percorridos na calibração; o erro é exibido em graus numa área de detalhes para o adulto.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/targets.ts#L14" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/targets.ts:14</a><details class="trecho"><summary>trecho</summary><pre>export const CALIBRATION_POINTS: readonly Point[] = [</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L473" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/CalibrationFlow.tsx:473</a><details class="trecho"><summary>trecho</summary><pre>for (const point of CALIBRATION_POINTS) {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L340" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/CalibrationFlow.tsx:340</a><details class="trecho"><summary>trecho</summary><pre>&lt;div&gt;&lt;dt&gt;{s.calAccuracy}&lt;/dt&gt;&lt;dd className=&quot;sess-metric-big&quot;&gt;{deg(o.accuracyDeg)}&lt;/dd&gt;&lt;/div&gt;</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“a verificação de câmera, luz e microfone, com dicas para quem vai ler;”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:8</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">A tela avalia rosto, distância, luz, taxa de quadros e microfone e escolhe uma dica conforme o problema detectado.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L183" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/EnvironmentCheck.tsx:183</a><details class="trecho"><summary>trecho</summary><pre>if (live.light === &#39;escuro&#39;) return s.coachDark</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L161" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/EnvironmentCheck.tsx:161</a><details class="trecho"><summary>trecho</summary><pre>light: est ? assessLight(lightLevel()) : null,</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L190" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/EnvironmentCheck.tsx:190</a><details class="trecho"><summary>trecho</summary><pre>if (needsMic &amp;&amp; mic === &#39;running&#39; &amp;&amp; !live.micHeard) return s.coachMic</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“a leitura em voz alta e em silêncio, com textos escolhidos pelo ano escolar”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:9</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">O fluxo tem as etapas de leitura em voz alta e silenciosa (a silenciosa exige câmera); o conjunto de textos é escolhido por faixa etária e ano escolar.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L30" target="_blank" rel="noopener noreferrer">apps/web/src/app/flow.tsx:30</a><details class="trecho"><summary>trecho</summary><pre>&#39;oralReading&#39;,</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L18" target="_blank" rel="noopener noreferrer">apps/web/src/features/texts/pick.ts:18</a><details class="trecho"><summary>trecho</summary><pre>export function textSetFor(setup: Pick&lt;Setup, &#39;ageBand&#39; | &#39;schoolYear&#39;&gt;): TextSetId {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L21" target="_blank" rel="noopener noreferrer">apps/web/src/features/texts/pick.ts:21</a><details class="trecho"><summary>trecho</summary><pre>if (setup.ageBand === &#39;6-9&#39;) return year !== null &amp;&amp; year &gt;= 4 ? &#39;grades4to5&#39; : &#39;grade3&#39;</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“uma pergunta depois de cada texto”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:9</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">Cada texto medido tem uma pergunta de três opções; o aquecimento e os textos cortados por &#96;?short=1&#96; não têm pergunta.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L157" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/OralReadingModule.tsx:157</a><details class="trecho"><summary>trecho</summary><pre>setPhase(measured.question ? { k: &#39;question&#39;, text: it.text } : { k: &#39;between&#39;, text: it.text })</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/SilentReadingModule.tsx#L88" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/SilentReadingModule.tsx:88</a><details class="trecho"><summary>trecho</summary><pre>setPhase({ k: text.question ? &#39;question&#39; : &#39;done&#39;, result })</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/texts.ts#L81" target="_blank" rel="noopener noreferrer">apps/web/src/features/texts/texts.ts:81</a><details class="trecho"><summary>trecho</summary><pre>{ prompt: &#39;O que o cachorro tinha na boca?&#39;</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“a tela de resultado, com a leitura reproduzida linha por linha”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:10</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">◐</span>parcial</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">✕</span>falhou</span> <span class="detalhe">A tela de resultado da sessão não mostrou reprodução linha por linha. O componente de reprodução aparece no código só em &#96;ObserverWindow.tsx&#96;, e a rota &#96;#/observer/replay&#96; o mostra com textos pré-gravados.</span></p>
+
+<dl class="campos"><div><dt>Existe</dt><dd>Há tela de resultado; há um componente de reprodução linha por linha (ReadingReplay), aberto na rota #/observer/replay com textos pré-gravados, e um botão de replay nas telas de transição entre textos.</dd></div><div><dt>Falta</dt><dd>A tela de resultado (OperatorResult) não importa nem renderiza o ReadingReplay ou outra reprodução da leitura.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/ObserverWindow.tsx#L33" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/ObserverWindow.tsx:33</a><details class="trecho"><summary>trecho</summary><pre>&lt;ReadingReplay text={t} provenance={result.provenance} /&gt;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L259" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/OralReadingModule.tsx:259</a><details class="trecho"><summary>trecho</summary><pre>&lt;Button variant=&quot;secondary&quot; onClick={() =&gt; setReplay(replayItems)}&gt;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L3" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/OperatorResult.tsx:3</a><details class="trecho"><summary>trecho</summary><pre>// times per line, measurement quality, referral wording) goes in the PDF</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/ReadingReplay.tsx#L29" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/ReadingReplay.tsx:29</a><details class="trecho"><summary>trecho</summary><pre>export function ReadingReplay({ text, title, provenance }: ReadingReplayProps) {</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“um relatório em PDF”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:10</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">O botão da tela de resultado monta o conteúdo e gera o PDF no navegador com pdf-lib.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L122" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/OperatorResult.tsx:122</a><details class="trecho"><summary>trecho</summary><pre>await downloadReportPdf(content, qrText, &#96;${t.pdfFile}-${record.startedAt.slice(0, 10)}&#96;)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfReport.ts#L32" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/pdfReport.ts:32</a><details class="trecho"><summary>trecho</summary><pre>const doc = await PDFDocument.create()</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“uma análise sobre o conjunto de dados ETDD70 que compara o olhar com o tempo de leitura sozinho.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:11</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">Scripts em research/ rodam o pipeline do produto sobre o ETDD70 e comparam um modelo só com tempo total com modelos de olhar; os dados por criança não estão no repositório.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L1" target="_blank" rel="noopener noreferrer">research/notebooks/ablation_eval.py:1</a><details class="trecho"><summary>trecho</summary><pre>ETDD70 ablation, step 4: does the line-level gaze add to total reading time?</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L66" target="_blank" rel="noopener noreferrer">research/notebooks/ablation_eval.py:66</a><details class="trecho"><summary>trecho</summary><pre>A_FEATURES = [&quot;log_totalReadingMs&quot;]</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/ablation/extract.ts#L389" target="_blank" rel="noopener noreferrer">research/ablation/extract.ts:389</a><details class="trecho"><summary>trecho</summary><pre>const analysis = analyzeRecording(samples, lines, GEOMETRY, PIPELINES[p])</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“On ETDD70, gaze plus reading time separated the two groups better than reading time alone at lab quality and at the noise level of the steadier of our two estimators, but 44 children are too few to confirm the gain or to rule it out.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L9" target="_blank" rel="noopener noreferrer">research/findings/G2-ablation-etdd70.md:9</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">O documento registra AUC 0,92 contra 0,90 a 30/s com 0,4° e intervalos da diferença que incluem zero; as linhas por criança não estão no repositório e o texto diz que os números não foram reproduzidos por uma segunda pessoa.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L153" target="_blank" rel="noopener noreferrer">research/findings/G2-ablation-etdd70.md:153</a><details class="trecho"><summary>trecho</summary><pre>| 30/s, 0.4° | 0.92 (0.81–0.97) | 43 | 0.90 (0.73–0.98) |</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L5" target="_blank" rel="noopener noreferrer">research/findings/G2-ablation-etdd70.md:5</a><details class="trecho"><summary>trecho</summary><pre>the numbers below have not been reproduced by a second person.</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L156" target="_blank" rel="noopener noreferrer">research/notebooks/ablation_eval.py:156</a><details class="trecho"><summary>trecho</summary><pre>def cross_validated(X: np.ndarray, y: np.ndarray, folds: int, repeats: int, seed: int = 0)</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“Tudo é processado no próprio aparelho”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:12</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">O modelo de rosto, o detector de voz e a geração do PDF rodam no navegador; a única função de chamada ao servidor é um GET de /api/health.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L50" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:50</a><details class="trecho"><summary>trecho</summary><pre>baseOptions: { modelAssetPath: MODEL_PATH, delegate },</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L46" target="_blank" rel="noopener noreferrer">apps/web/src/lib/audio/vad.ts:46</a><details class="trecho"><summary>trecho</summary><pre>analyser.getFloatTimeDomainData(buf)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L13" target="_blank" rel="noopener noreferrer">apps/web/src/lib/api.ts:13</a><details class="trecho"><summary>trecho</summary><pre>return getJson&lt;Health&gt;(&#39;/api/health&#39;)</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“o vídeo nunca sai do navegador e nunca é gravado.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <span class="mono">formulário · descricao.md:12</span></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">Não foram encontrados MediaRecorder nem envio de quadros no código do app; o vídeo vai para um elemento &lt;video&gt; local e para os estimadores.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L246" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:246</a><details class="trecho"><summary>trecho</summary><pre>await attachStream(el, stream)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:131</a><details class="trecho"><summary>trecho</summary><pre>const result = this.landmarker.detectForVideo(video, timestamp)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/e2e/helpers.ts#L39" target="_blank" rel="noopener noreferrer">e2e/helpers.ts:39</a><details class="trecho"><summary>trecho</summary><pre>expect(externalRequests, &#39;requests to other hosts&#39;).toEqual([])</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“Camera frames and sound from the microphone are analysed on the device and never sent to the server or to anyone else.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/privacy.md#L7" target="_blank" rel="noopener noreferrer">docs/privacy.md:7</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">O áudio é analisado por um AnalyserNode em memória e os quadros pelos estimadores locais; não foi encontrado envio de nenhum dos dois.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L33" target="_blank" rel="noopener noreferrer">apps/web/src/lib/audio/vad.ts:33</a><details class="trecho"><summary>trecho</summary><pre>const analyser = ctx.createAnalyser()</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L146" target="_blank" rel="noopener noreferrer">packages/gaze-webgazer/src/WebGazerProvider.ts:146</a><details class="trecho"><summary>trecho</summary><pre>eyes = (await tracker.getEyePatches(video, canvas, canvas.width, canvas.height)) || null</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L7" target="_blank" rel="noopener noreferrer">apps/web/src/lib/api.ts:7</a><details class="trecho"><summary>trecho</summary><pre>const res = await fetch(path)</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“No third-party scripts, fonts, analytics or model downloads at run time.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/privacy.md#L12" target="_blank" rel="noopener noreferrer">docs/privacy.md:12</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">Modelo, wasm, WebGazer e fontes são carregados da própria origem; o download do modelo no script de preparação ocorre na instalação, e há verificação e2e de requisições externas.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L23" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:23</a><details class="trecho"><summary>trecho</summary><pre>const MODEL_PATH = &#96;${ASSET_BASE}models/face_landmarker.task&#96;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L45" target="_blank" rel="noopener noreferrer">packages/gaze-webgazer/src/WebGazerProvider.ts:45</a><details class="trecho"><summary>trecho</summary><pre>script.src = &#96;${VENDOR}/webgazer.js&#96;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/index.html#L18" target="_blank" rel="noopener noreferrer">apps/web/index.html:18</a><details class="trecho"><summary>trecho</summary><pre>&lt;link rel=&quot;preload&quot; href=&quot;/fonts/public-sans/public-sans-latin-wght-normal.woff2&quot;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/e2e/helpers.ts#L27" target="_blank" rel="noopener noreferrer">e2e/helpers.ts:27</a><details class="trecho"><summary>trecho</summary><pre>if (new URL(url).origin !== origin) externalRequests.push(url)</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“It is not a diagnostic tool and shows no dyslexia score.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L5" target="_blank" rel="noopener noreferrer">README.md:5</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">Não há índice numérico na tela de resultado e há aviso de que não é diagnóstico; o app se apresenta como &quot;Triagem de dislexia&quot;, informa se há &quot;indicadores associados à dislexia&quot; e calcula internamente um score que a tela não exibe.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L31" target="_blank" rel="noopener noreferrer">apps/web/src/i18n/claims.ts:31</a><details class="trecho"><summary>trecho</summary><pre>productKind: &#39;Triagem de dislexia · protótipo em validação&#39;,</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L34" target="_blank" rel="noopener noreferrer">apps/web/src/i18n/claims.ts:34</a><details class="trecho"><summary>trecho</summary><pre>indicatorsHeadline: &#39;Esta leitura apresentou indicadores associados à dislexia.&#39;,</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L33" target="_blank" rel="noopener noreferrer">apps/web/src/i18n/claims.ts:33</a><details class="trecho"><summary>trecho</summary><pre>notDiagnosis: &#39;Isto não é um diagnóstico.&#39;,</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/scoring.ts#L525" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/scoring.ts:525</a><details class="trecho"><summary>trecho</summary><pre>const value = Math.round(100 * Math.sqrt(sws / sw))</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“&#96;outcome.ts&#96;: turns the scored record into one of: indicators found, none found, could not be measured.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/README.md#L12" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/README.md:12</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">outcomeOf devolve &#39;unmeasurable&#39;, &#39;indicators&#39; ou &#39;none&#39;; os indicadores considerados são wcpm e silentWpm.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/outcome.ts#L20" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/outcome.ts:20</a><details class="trecho"><summary>trecho</summary><pre>export function outcomeOf(scored: Scored): Outcome {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/outcome.ts#L13" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/outcome.ts:13</a><details class="trecho"><summary>trecho</summary><pre>export const INDICATOR_IDS: readonly FeatureId[] = [&#39;wcpm&#39;, &#39;silentWpm&#39;]</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“The calibration starts every other registered estimator (WebGazer) as well, calibrates and validates them side by side on the same frames, runs the dot check on those that pass, and keeps the one with the higher share of right lines (then the lower error).”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/README.md#L42" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/README.md:42</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+
+<p class="obs">Os demais estimadores registrados são iniciados, calibrados nos mesmos quadros, testados com o ponto móvel se passam na validação e ordenados por percentual de linha certa e depois erro.</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L317" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:317</a><details class="trecho"><summary>trecho</summary><pre>for (const id of candidateIds()) startEstimator(id)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/index.ts#L7" target="_blank" rel="noopener noreferrer">packages/gaze-webgazer/src/index.ts:7</a><details class="trecho"><summary>trecho</summary><pre>registerProvider(&#39;webgazer&#39;, () =&gt; new WebGazerProvider())</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L532" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/CalibrationFlow.tsx:532</a><details class="trecho"><summary>trecho</summary><pre>const validated = hopeless ? [] : trials.filter((t) =&gt; validationPasses(t.validation))</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L399" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/CalibrationFlow.tsx:399</a><details class="trecho"><summary>trecho</summary><pre>if (pa !== pb) return pb - pa</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“small server (Hono on Node); holds the LLM key”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L42" target="_blank" rel="noopener noreferrer">README.md:42</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">◐</span>parcial</span></p>
+
+
+<dl class="campos"><div><dt>Existe</dt><dd>Servidor Hono em Node com uma rota, GET /api/health.</dd></div><div><dt>Falta</dt><dd>Nenhum código lê ou usa uma chave de LLM; a variável LLM_API_KEY aparece apenas comentada no .env.example.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/app.ts#L9" target="_blank" rel="noopener noreferrer">apps/api/src/app.ts:9</a><details class="trecho"><summary>trecho</summary><pre>app.get(&#39;/api/health&#39;, (c) =&gt; {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/server.ts#L6" target="_blank" rel="noopener noreferrer">apps/api/src/server.ts:6</a><details class="trecho"><summary>trecho</summary><pre>serve({ fetch: app.fetch, port }, (info) =&gt; {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/.env.example#L8" target="_blank" rel="noopener noreferrer">apps/api/.env.example:8</a><details class="trecho"><summary>trecho</summary><pre># LLM_API_KEY=</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“&#96;?sim=1&#96; runs the whole flow on simulated gaze, with no camera.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L64" target="_blank" rel="noopener noreferrer">README.md:64</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>confirmada</span></p>
+<p class="linha-estado"><span class="apagado">No uso</span> <span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="obs">Com &#96;?sim=1&#96; a câmera é trocada por um canvas e o olhar por um provedor sintético; a leitura em voz alta continua chamando o microfone via startVad().</p>
+<dl class="campos"></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L165" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:165</a><details class="trecho"><summary>trecho</summary><pre>return params().get(&#39;sim&#39;) === &#39;1&#39;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L240" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:240</a><details class="trecho"><summary>trecho</summary><pre>stream = canvas.captureStream(30)</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L195" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:195</a><details class="trecho"><summary>trecho</summary><pre>if (simForced()) return &#39;synthetic&#39;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L110" target="_blank" rel="noopener noreferrer">apps/web/src/features/reading/OralReadingModule.tsx:110</a><details class="trecho"><summary>trecho</summary><pre>const vad = await startVad()</pre></details></li></ul>
+</article><article class="bloco">
+<blockquote>“The prototype reached about 30 samples per second and about 2° of error on a good laptop, and half that rate on a slower one.”</blockquote>
+<p class="fonte"><span class="apagado">Fonte</span> <a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/claims.md#L19" target="_blank" rel="noopener noreferrer">docs/claims.md:19</a></p>
+<p class="linha-estado"><span class="apagado">No código</span> <span class="estado"><span class="marcador" aria-hidden="true">◐</span>parcial</span></p>
+
+
+<dl class="campos"><div><dt>Existe</dt><dd>Há um registro de três sessões do protótipo com cerca de 30 amostras por segundo em um MacBook Air e 12 a 15 em um notebook Windows.</dd></div><div><dt>Falta</dt><dd>A tabela não traz medida do erro de cerca de 2°; o valor aparece afirmado em texto, e o registro diz que o tamanho da tela não foi medido. Os dados brutos das sessões não foram encontrados.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L25" target="_blank" rel="noopener noreferrer">research/findings/prototype-sessions.md:25</a><details class="trecho"><summary>trecho</summary><pre>| 2 | MacBook Air, fullscreen, head still | 30 | WebGazer | 89% | 17% | 7 |</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L27" target="_blank" rel="noopener noreferrer">research/findings/prototype-sessions.md:27</a><details class="trecho"><summary>trecho</summary><pre>| 3 | Windows laptop, not fullscreen | 12 to 15 | WebGazer | 100% | 18% | 8 |</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L39" target="_blank" rel="noopener noreferrer">research/findings/prototype-sessions.md:39</a><details class="trecho"><summary>trecho</summary><pre>**Screen size was never measured.** Width and distance were left at the defaults in all three sessions</pre></details></li></ul>
+</article></div>
 </details>
 </section><section class="parte" id="parte-nao_declarado">
 <details><summary><h2>Usado e não declarado</h2><span class="contagem">0 registros</span></summary>
 <div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
 </details>
 </section><section class="parte" id="parte-uso">
-<details><summary><h2>Teste de uso</h2><span class="contagem">1 registro</span></summary>
+<details><summary><h2>Teste de uso</h2><span class="contagem">19 registros</span></summary>
 <div class="conteudo"><article class="bloco">
+<header><h3>Instalação</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">8 s</p>
+
+
+</article><article class="bloco">
+<header><h3>Compilação</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">1 s</p>
+
+
+</article><article class="bloco">
+<header><h3>Subida local</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span> <span class="detalhe">o projeto não abre página web: npm error command sh -c node --watch --env-file-if-exists=.env src/server.ts</span></p>
+<p class="valor">3 s</p>
+
+
+</article><article class="bloco">
 <header><h3>Deploy responde</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">–</span>não informado</span></p>
+
+
+
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">01</span>
+<div>
+<h3>Rode &#96;npm run dev&#96; sem criar &#96;apps/api/.env&#96; e abra http://localhost:5273</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">✕</span>falhou</span> <span class="detalhe">Error: ENOENT: no such file or directory, watch &#39;/projeto/apps/api/.env&#39;</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>A interface respondeu HTTP 200 na porta 5273, o processo da API encerrou com erro e &#96;/api/health&#96; respondeu 502. Teste feito com Node v22.23.5; o README pede 22.18 ou mais novo.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-04.txt:32</span><details class="trecho"><summary>trecho</summary><pre>Error: ENOENT: no such file or directory, watch &#39;/projeto/apps/api/.env&#39;</pre></details></li><li><span class="mono">log · capturas/uso/comando-04.txt:113</span><details class="trecho"><summary>trecho</summary><pre>HTTP/1.1 502 Bad Gateway</pre></details></li><li><span class="mono">log · capturas/uso/comando-38.txt:10</span><details class="trecho"><summary>trecho</summary><pre>Error: ENOENT: no such file or directory, watch &#39;/projeto/apps/api/.env&#39;</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">02</span>
+<div>
+<h3>Com a interface do &#96;npm run dev&#96; ainda no ar, rode &#96;node apps/api/src/server.ts&#96; e abra &#96;http://localhost:5273/?sim=1&amp;short=1&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>A API passou a responder e a tela de configuração mostrou sensores, contexto, faixa de idade e ano escolar. As telas foram operadas em Chromium headless por script, com as opções que vêm marcadas.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-11.txt:19</span><details class="trecho"><summary>trecho</summary><pre>[api] listening on http://localhost:8787</pre></details></li><li><span class="mono">log · capturas/uso/comando-11.txt:34</span><details class="trecho"><summary>trecho</summary><pre>Configure antes de entregar o aparelho à pessoa avaliada. O tempo estimado aparece ao lado.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">03</span>
+<div>
+<h3>Clique em &#96;Sessão curta de teste&#96; e em &#96;Continuar (demonstração)&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Passou pela tela de consentimento e chegou à etapa 1, com calibração simulada e dicas para quem vai ler.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-14.txt:5</span><details class="trecho"><summary>trecho</summary><pre>Calibração simulada (sem câmera).</pre></details></li><li><span class="mono">log · capturas/uso/comando-14.txt:7</span><details class="trecho"><summary>trecho</summary><pre>Óculos: se lê bem sem eles, tire-os agora. Se precisa deles para ler, fique com eles.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">04</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar&#96;, aguarde o fim da calibração e abra &#96;Para quem aplica&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Com olhar simulado, a tela mostrou exatidão de 0,1°, precisão de 0,4° e 5 de 5 pontos de conferência.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-18.txt:9</span><details class="trecho"><summary>trecho</summary><pre>Exatidão (erro médio)</pre></details></li><li><span class="mono">log · capturas/uso/comando-18.txt:23</span><details class="trecho"><summary>trecho</summary><pre>Olhar simulado, sem câmera: números de teste, não de uma pessoa.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">05</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar com um texto de aquecimento&#96;, aperte &#96;Enter&#96; no fim de cada tela e responda à pergunta com &#96;2&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Apareceram o texto de aquecimento, um texto em três telas e uma pergunta com três alternativas. No modo simulado não houve fala.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-20.txt:7</span><details class="trecho"><summary>trecho</summary><pre>O que o cachorro tinha na boca?</pre></details></li><li><span class="mono">log · capturas/uso/comando-21.txt:2</span><details class="trecho"><summary>trecho</summary><pre>Muito bem! Você leu todos os textos.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">06</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; e em &#96;Começar&#96; na leitura silenciosa, aperte &#96;Enter&#96; no fim de cada tela e responda à pergunta com &#96;2&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Apareceram o texto em duas telas e uma pergunta com três alternativas.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-21.txt:6</span><details class="trecho"><summary>trecho</summary><pre>Onde o chapéu parou?</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">07</span>
+<div>
+<h3>Clique em &#96;Continuar&#96; para ver a tela final do participante</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>A tela agradece e pede que a pessoa chame o adulto.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-23.txt:3</span><details class="trecho"><summary>trecho</summary><pre>Parabéns, você terminou!</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">08</span>
+<div>
+<h3>Segure o botão &#96;Sou o adulto: continuar&#96; por um segundo e veja o resultado</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>A tela mostrou o aviso de dados simulados, a frase de que não houve indicadores, a orientação e os botões de download. Não mostrou tempos, medidas por linha nem reprodução da leitura.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-24.txt:11</span><details class="trecho"><summary>trecho</summary><pre>Esta leitura não apresentou indicadores associados à dislexia.</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">09</span>
+<div>
+<h3>Clique em &#96;Baixar relatório (PDF)&#96;</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Foi baixado um PDF de duas páginas com resultado, medidas e referências, tempo total, tempo por linha e qualidade da medição.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-26.txt:2</span><details class="trecho"><summary>trecho</summary><pre>download: relatorio-triagem-dislexia-2026-11-28.pdf</pre></details></li><li><span class="mono">log · capturas/uso/comando-28.txt:9</span><details class="trecho"><summary>trecho</summary><pre>Relatório de triagem de dislexia</pre></details></li></ul>
+</div>
+</article><article class="bloco passo">
+<span class="mono numero" aria-hidden="true">10</span>
+<div>
+<h3>Abra &#96;http://localhost:5273/?short=1&#96;, clique em &#96;Começar avaliação&#96; e em &#96;Continuar (demonstração)&#96; para ver a verificação sem simulação</h3>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<dl class="campos"><div><dt>Observado</dt><dd>Com a câmera sintética do Chromium (sem rosto), a tela mostrou rosto, distância, luz, quadros por segundo e microfone. Pediu que a pessoa olhasse para a tela e manteve &#96;Continuar&#96; desabilitado, com a opção &#96;Continuar mesmo assim&#96;.</dd></div></dl>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-34.txt:18</span><details class="trecho"><summary>trecho</summary><pre>Não encontramos seu rosto. Olhe para a tela.</pre></details></li><li><span class="mono">log · capturas/uso/comando-34.txt:24</span><details class="trecho"><summary>trecho</summary><pre>&#39;BUTTON:button Continuar [desabilitado]&#39;,</pre></details></li></ul>
+</div>
+</article><article class="bloco">
+<header><h3>Entrada inesperada: Câmera sintética sem rosto, seguindo com &#96;Continuar mesmo assim&#96; e iniciando a calibração</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+<p class="obs">A calibração terminou com a mensagem de que a câmera não acompanhou o olhar e ofereceu &#96;Refazer calibração&#96; ou &#96;Continuar só com voz&#96;.</p>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-36.txt:11</span><details class="trecho"><summary>trecho</summary><pre>A câmera não conseguiu acompanhar bem o seu olhar</pre></details></li><li><span class="mono">log · capturas/uso/comando-36.txt:16</span><details class="trecho"><summary>trecho</summary><pre>Continuar só com voz</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Entrada inesperada: URL com &#96;sim=banana&#96;, &#96;short=999&#96; e &#96;brand&#96; de 5000 caracteres</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+<p class="obs">A tela de configuração abriu normalmente.</p>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-37.txt:29</span><details class="trecho"><summary>trecho</summary><pre>tamanho do texto da pagina: 1631</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Entrada inesperada: Rota inexistente &#96;/api/nao-existe&#96;</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+<p class="obs">O servidor respondeu 404.</p>
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-37.txt:4</span><details class="trecho"><summary>trecho</summary><pre>HTTP/1.1 404 Not Found</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Rastreamento do olhar com webcam e rosto reais</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span> <span class="detalhe">O container não tem webcam nem pessoa diante da câmera; o fluxo completo foi percorrido com &#96;?sim=1&#96;.</span></p>
+
+
+<ul class="evidencias" aria-label="Evidências"><li><span class="mono">log · capturas/uso/comando-36.txt:14</span><details class="trecho"><summary>trecho</summary><pre>Para quem aplica: a câmera não conseguiu usar as imagens do rosto.</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Medida da voz na leitura em voz alta com fala real</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">◌</span>não foi possível testar</span> <span class="detalhe">O container não tem microfone nem pessoa lendo; os valores de voz da sessão testada são simulados.</span></p>
 
 
 
 </article></div>
 </details>
 </section><section class="parte" id="parte-ia">
-<details><summary><h2>Uso de IA</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Uso de IA</h2><span class="contagem">3 registros</span></summary>
+<div class="conteudo"><article class="bloco">
+<header><h3>Nenhuma biblioteca de IA nas dependências e nenhuma linha de código que cite provedores de IA</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+
+
+</article><article class="bloco">
+<header><h3>Chamada a MediaPipe (modelo local no navegador)</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">face_landmarker.task (FaceLandmarker)</p>
+<p class="obs">Extrair pontos do rosto e das íris de cada quadro para estimar o olhar.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L49" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:49</a><details class="trecho"><summary>trecho</summary><pre>return vision.FaceLandmarker.createFromOptions(fileset, {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:131</a><details class="trecho"><summary>trecho</summary><pre>const result = this.landmarker.detectForVideo(video, timestamp)</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Chamada a WebGazer (modelo local no navegador)</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">TFFaceMesh + RidgeReg</p>
+<p class="obs">Segundo estimador de olhar, comparado com o MediaPipe na calibração.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L89" target="_blank" rel="noopener noreferrer">packages/gaze-webgazer/src/WebGazerProvider.ts:89</a><details class="trecho"><summary>trecho</summary><pre>this.tracker = new wg.tracker.TFFaceMesh()</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L90" target="_blank" rel="noopener noreferrer">packages/gaze-webgazer/src/WebGazerProvider.ts:90</a><details class="trecho"><summary>trecho</summary><pre>this.regression = new wg.reg.RidgeReg()</pre></details></li></ul>
+</article></div>
 </details>
 </section><section class="parte" id="parte-linha_do_tempo">
-<details><summary><h2>Linha do tempo</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Linha do tempo</h2><span class="contagem">3 registros</span></summary>
+<div class="conteudo"><article class="bloco">
+<header><h3>Repositório criado</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">28/11 09:45</p>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/lucasrabay/dyssolution" target="_blank" rel="noopener noreferrer">https://github.com/lucasrabay/dyssolution</a></li></ul>
+</article><article class="bloco">
+<header><h3>Push forçado</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">Horário</th><th scope="col">Branch</th><th scope="col">Commit</th></tr></thead><tbody><tr><td class="">28/11 13:03</td><td class="">core/session-v1</td><td class="">5bd7fe1</td></tr></tbody></table></div>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/lucasrabay/dyssolution" target="_blank" rel="noopener noreferrer">https://github.com/lucasrabay/dyssolution</a></li></ul>
+</article><article class="bloco">
+<header><h3>Commit muito grande</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">ba2397a, 6238 linhas adicionadas em 75 arquivos, de 40333 no histórico</p>
+<p class="obs">4079 linhas fora de arquivos de trava e gerados</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/lucasrabay/dyssolution/commit/ba2397a5ebdbdf5d4d0346d2ffdf3332b33004f3" target="_blank" rel="noopener noreferrer">https://github.com/lucasrabay/dyssolution/commit/ba2397a5ebdbdf5d4d0346d2ffdf3332b33004f3</a></li></ul>
+</article></div>
 </details>
 </section><section class="parte" id="parte-origem">
-<details><summary><h2>Origem do código</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Origem do código</h2><span class="contagem">1 registro</span></summary>
+<div class="conteudo"><article class="bloco">
+<header><h3>Nenhum arquivo igual ao de outra equipe nesta rodada</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+<p class="obs">19 equipes comparadas; só conteúdo idêntico depois de normalizar espaços</p>
+
+</article></div>
 </details>
 </section><section class="parte" id="parte-parecidos">
 <details><summary><h2>Projetos parecidos no mundo</h2><span class="contagem">5 registros</span></summary>
 <div class="conteudo"><article class="bloco">
-<header><h3>Lexplore (Lexplore School / Lexplore Home)</h3></header>
+<header><h3>Lexplore</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
-<p class="valor">Avaliação de leitura no navegador que usa a webcam do computador para acompanhar os olhos e o microfone para registrar a voz enquanto o aluno lê, e gera um perfil de leitura para escolas ou famílias.</p>
-<p class="obs">Em comum: Usa webcam comum e voz no navegador para medir a leitura de textos curtos, com perguntas sobre o texto, para escolas e famílias. As páginas dizem que o resultado não diagnostica dislexia nem substitui a avaliação de especialista. Diferente: Compara o aluno com normas por idade e indica próximos passos e práticas; a versão para famílias custa €29, mostra inglês e sueco como opções e informa que os dados de olhar e voz são armazenados na UE/EEE.</p>
-<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://lexplore.com/lexplore-assessment" target="_blank" rel="noopener noreferrer">https://lexplore.com/lexplore-assessment</a></li><li><a class="mono quebra" href="https://lexplore.com/flex" target="_blank" rel="noopener noreferrer">https://lexplore.com/flex</a></li><li><a class="mono quebra" href="https://info.lexplore.com/en/support/guide-web-assessment" target="_blank" rel="noopener noreferrer">https://info.lexplore.com/en/support/guide-web-assessment</a></li></ul>
+<p class="valor">Serviço de avaliação de leitura que usa a webcam para acompanhar os olhos, com IA, e entrega um perfil de leitura e um plano de próximos passos para escolas e famílias.</p>
+<p class="obs">Em comum: Acompanha pela webcam o olhar de quem lê, em voz alta e em silêncio; o guia de resultados descreve perguntas sobre o texto, tempo de fixação, frequência de regressões e visualizações dos movimentos dos olhos. Diferente: Atribui nível e pontuação de leitura por série, e a página informa que os dados são armazenados na União Europeia e no EEE; a equipe descreve processamento no próprio aparelho e não mostra pontuação de dislexia.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://www.lexplore.com/" target="_blank" rel="noopener noreferrer">https://www.lexplore.com/</a></li><li><a class="mono quebra" href="https://info.lexplore.com/en/support/the-complete-guide-of-lexplores-results" target="_blank" rel="noopener noreferrer">https://info.lexplore.com/en/support/the-complete-guide-of-lexplores-results</a></li></ul>
 </article><article class="bloco">
 <header><h3>EyeLearn</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
-<p class="valor">Projeto acadêmico brasileiro que acompanha com a câmera comum o olhar de crianças de 7 a 10 anos durante a leitura e descreve padrões de leitura para o professor, sem fazer diagnóstico.</p>
-<p class="obs">Em comum: Interface em português, rastreamento do olhar com calibração e processamento das imagens no aparelho, medidas como fixações e regressões, relatórios em PDF e uso do conjunto de dados ETDD70. Diferente: A criança lê no celular como tarefa de casa e não vê os resultados, que vão para um painel do professor; a página não menciona análise de voz.</p>
+<p class="valor">Projeto acadêmico em português que acompanha pela câmera do celular, no navegador, o olhar de crianças de 7 a 10 anos durante a leitura e mostra os padrões de leitura ao professor.</p>
+<p class="obs">Em comum: Rastreamento do olhar com câmera comum no navegador, processado no aparelho, com fixações e regressões, relatório em PDF, uso da base ETDD70 e aviso de que não faz diagnóstico. Diferente: Usa a câmera do celular, a criança não vê o resultado, o professor recebe um painel com comparação com a turma ou a ETDD70, e há um modelo de classificação; a página não menciona análise de voz.</p>
 <ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/Tonbarbos/EyeLearn" target="_blank" rel="noopener noreferrer">https://github.com/Tonbarbos/EyeLearn</a></li></ul>
 </article><article class="bloco">
-<header><h3>DyutiPath</h3></header>
+<header><h3>Akshar Mitra</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
-<p class="valor">Ferramenta gratuita de triagem para crianças do ensino fundamental que usa minijogos, com webcam e voz, para apontar possíveis sinais de dislexia, disgrafia e outras diferenças do neurodesenvolvimento.</p>
-<p class="obs">Em comum: Usa a webcam no navegador para detectar fixações e retornos do olhar na leitura, processa tudo no aparelho, gera resumos para imprimir e se apresenta como apoio que não substitui avaliação clínica. Diferente: É voltada a tablet, com cerca de 15 minutos de minijogos (pseudopalavras, nomeação rápida, escrita), usa voz em inglês e hindi e gera pontuações de triagem.</p>
-<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://www.producthunt.com/products/dyutipath" target="_blank" rel="noopener noreferrer">https://www.producthunt.com/products/dyutipath</a></li></ul>
+<p class="valor">Proposta de pesquisa para triagem de dislexia em crianças que combina olhar por webcam, leitura em voz alta, escrita à mão e questionário em um perfil de risco.</p>
+<p class="obs">Em comum: Usa webcam e fala durante a leitura, mede fixações, regressões e tempo total, usa a base ETDD70 e se declara não diagnóstica. Diferente: Emite rótulo de disléxico ou típico e níveis de risco, inclui escrita e questionário, e a implementação é voltada ao inglês.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12699383/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC12699383/</a></li></ul>
 </article><article class="bloco">
-<header><h3>AKSHAR</h3></header>
+<header><h3>Lexora</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
-<p class="valor">Aplicativo web que ajuda pais a perceber possíveis sinais de dislexia em crianças por meio de um questionário de triagem e de um teste de leitura com rastreamento do olhar.</p>
-<p class="obs">Em comum: Rastreamento do olhar pelo navegador (WebGazer.js) durante a leitura e relatório em PDF para levar adiante. Diferente: Voltado a pais de crianças de 5 a 12 anos, com textos e relatórios gerados por IA (Gemini); a página não menciona análise de voz.</p>
-<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/gezzStack/akshar" target="_blank" rel="noopener noreferrer">https://github.com/gezzStack/akshar</a></li></ul>
+<p class="valor">Plataforma de código aberto para triagem de dislexia com rastreamento do olhar calibrado, aprendizado de máquina e tarefas de leitura.</p>
+<p class="obs">Em comum: Tem modo por webcam no navegador com calibração a cada sessão, referencia a base ETDD70 e se declara não diagnóstica. Diferente: Gera uma predição em um serviço de ML separado, pode salvar dados do olhar em nuvem e aceita rastreador Tobii; a página não menciona voz.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/khalilelemam/lexora" target="_blank" rel="noopener noreferrer">https://github.com/khalilelemam/lexora</a></li></ul>
 </article><article class="bloco">
-<header><h3>Aprendizagem Guiada</h3></header>
+<header><h3>Neuro Vision</h3></header>
 <p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
-<p class="valor">Projeto do programa Centelha em Roraima que usa rastreamento ocular para identificar as palavras em que a pessoa tem dificuldade na leitura e aplica uma intervenção multissensorial.</p>
-<p class="obs">Em comum: Acompanha o movimento dos olhos durante a leitura em português, no Brasil, com foco em dislexia e em estudantes. Diferente: Usa um equipamento de rastreamento ocular importado, ligado a um computador, e inclui terapia além da identificação das dificuldades.</p>
-<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://news.confap.org.br/projeto-utiliza-dispositivo-de-rastreamento-ocular-para-identificar-transtornos-de-aprendizagem/" target="_blank" rel="noopener noreferrer">https://news.confap.org.br/projeto-utiliza-dispositivo-de-rastreamento-ocular-para-identificar-transtornos-de-aprendizagem/</a></li></ul>
+<p class="valor">Protótipo experimental de triagem de dislexia que usa webcam (MediaPipe FaceMesh), extrai 12 características dos movimentos dos olhos e as passa a um modelo Random Forest.</p>
+<p class="obs">Em comum: Rastreamento do olhar por webcam em aplicação web voltado a dificuldades de leitura, com menção a reconhecimento de fala e aviso de que não é diagnóstico clínico. Diferente: Produz um resultado de triagem por modelo e guarda dados em banco MySQL.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono quebra" href="https://github.com/KVS2006/NEUROVISION" target="_blank" rel="noopener noreferrer">https://github.com/KVS2006/NEUROVISION</a></li></ul>
 </article></div>
 </details>
 </section><section class="parte" id="parte-arquitetura">
-<details><summary><h2>Arquitetura</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Arquitetura</h2><span class="contagem">11 registros</span></summary>
+<div class="conteudo"><article class="bloco">
+<header><h3>Linguagens e tamanho</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">Linguagem</th><th scope="col">Arquivos</th><th scope="col">Linhas</th></tr></thead><tbody><tr><td class="">TypeScript</td><td class="mono">195</td><td class="mono">23498</td></tr><tr><td class="">JavaScript</td><td class="mono">8</td><td class="mono">18312</td></tr><tr><td class="">Markdown</td><td class="mono">53</td><td class="mono">6288</td></tr><tr><td class="">CSS</td><td class="mono">13</td><td class="mono">1734</td></tr><tr><td class="">HTML</td><td class="mono">3</td><td class="mono">1086</td></tr><tr><td class="">Python</td><td class="mono">3</td><td class="mono">708</td></tr><tr><td class="">JSON</td><td class="mono">14</td><td class="mono">222</td></tr><tr><td class="">YAML</td><td class="mono">1</td><td class="mono">43</td></tr></tbody></table></div>
+<p class="obs">304 arquivos de texto e 52543 linhas no total, sem contar dependências instaladas, arquivos de trava e binários.</p>
+
+</article><article class="bloco">
+<header><h3>App web (React)</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>apps/web/src/main.tsx</li><li>apps/web/src/app/flow.tsx</li><li>apps/web/src/app/steps.tsx</li></ul>
+<p class="obs">Conduz o fluxo da sessão: preparação, consentimento, checagem, calibração, leituras e resultado.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/main.tsx#L11" target="_blank" rel="noopener noreferrer">apps/web/src/main.tsx:11</a><details class="trecho"><summary>trecho</summary><pre>createRoot(document.getElementById(&#39;root&#39;)!).render(</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L25" target="_blank" rel="noopener noreferrer">apps/web/src/app/flow.tsx:25</a><details class="trecho"><summary>trecho</summary><pre>export const STEP_ORDER: StepId[] = [</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Sessão de medida</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>apps/web/src/features/session/engine.ts</li><li>apps/web/src/features/session/CalibrationFlow.tsx</li><li>apps/web/src/features/session/EnvironmentCheck.tsx</li></ul>
+<p class="obs">Abre a câmera, escolhe os estimadores, faz a checagem do ambiente e a calibração.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L304" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/engine.ts:304</a><details class="trecho"><summary>trecho</summary><pre>export async function startGaze(): Promise&lt;Estimator&gt; {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L419" target="_blank" rel="noopener noreferrer">apps/web/src/features/session/CalibrationFlow.tsx:419</a><details class="trecho"><summary>trecho</summary><pre>async function calibrate(</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Pacote de olhar e análise</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>packages/gaze/src/index.ts</li><li>packages/gaze/src/browser/MediaPipeProvider.ts</li><li>packages/gaze-webgazer/src/WebGazerProvider.ts</li></ul>
+<p class="obs">Estimadores de olhar no navegador e pipeline de análise das medidas de leitura.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/index.ts#L10" target="_blank" rel="noopener noreferrer">packages/gaze/src/index.ts:10</a><details class="trecho"><summary>trecho</summary><pre>export * from &#39;./analysis/pipeline.ts&#39;</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L58" target="_blank" rel="noopener noreferrer">packages/gaze/src/browser/MediaPipeProvider.ts:58</a><details class="trecho"><summary>trecho</summary><pre>export class MediaPipeProvider extends ProviderBase implements AppGazeProvider {</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Resultado e relatório</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>apps/web/src/features/results/scoring.ts</li><li>apps/web/src/features/results/OperatorResult.tsx</li><li>apps/web/src/features/results/pdfReport.ts</li></ul>
+<p class="obs">Aplica regras com valores de referência ao registro, mostra o desfecho e gera o PDF.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/scoring.ts#L464" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/scoring.ts:464</a><details class="trecho"><summary>trecho</summary><pre>export function scoreRecord(record: AssessmentRecord, options: ScoreOptions = {}): Scored {</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfReport.ts#L212" target="_blank" rel="noopener noreferrer">apps/web/src/features/results/pdfReport.ts:212</a><details class="trecho"><summary>trecho</summary><pre>export async function downloadReportPdf(content: ReportContent, qrText: string, fileName: string): Promise&lt;void&gt; {</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Servidor API</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>apps/api/src/server.ts</li><li>apps/api/src/app.ts</li></ul>
+<p class="obs">Servidor Hono com a rota /api/health.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/app.ts#L7" target="_blank" rel="noopener noreferrer">apps/api/src/app.ts:7</a><details class="trecho"><summary>trecho</summary><pre>export const app = new Hono()</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Experimento ETDD70</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<ul class="lista"><li>research/ablation/extract.ts</li><li>research/notebooks/ablation_eval.py</li><li>research/notebooks/ablation_quality.py</li></ul>
+<p class="obs">Scripts fora do app que degradam dados de olhar de laboratório e comparam modelos com tempo de leitura.</p>
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L1" target="_blank" rel="noopener noreferrer">research/notebooks/ablation_eval.py:1</a><details class="trecho"><summary>trecho</summary><pre>ETDD70 ablation, step 4: does the line-level gaze add to total reading time?</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Diferença entre a arquitetura descrita e a encontrada</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">descrito</th><th scope="col">encontrado</th></tr></thead><tbody><tr><td class="">README: o repositório é um esqueleto e as telas de sessão e funcionalidades do produto vêm depois.</td><td class="">O código tem o fluxo com calibração, leitura em voz alta e silenciosa e tela de resultado.</td></tr></tbody></table></div>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L7" target="_blank" rel="noopener noreferrer">README.md:7</a><details class="trecho"><summary>trecho</summary><pre>The repository is a skeleton today</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L25" target="_blank" rel="noopener noreferrer">apps/web/src/app/flow.tsx:25</a><details class="trecho"><summary>trecho</summary><pre>export const STEP_ORDER: StepId[] = [</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Diferença entre a arquitetura descrita e a encontrada</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">descrito</th><th scope="col">encontrado</th></tr></thead><tbody><tr><td class="">README: o app web fala com o servidor por /api e a página deve mostrar o servidor como &quot;conectado&quot;.</td><td class="">getHealth está definido em lib/api.ts, e não foi encontrado nenhum arquivo do app web que o importe.</td></tr></tbody></table></div>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L66" target="_blank" rel="noopener noreferrer">README.md:66</a><details class="trecho"><summary>trecho</summary><pre>The web app talks to the server only through &#96;/api&#96;, on its own address.</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L12" target="_blank" rel="noopener noreferrer">apps/web/src/lib/api.ts:12</a><details class="trecho"><summary>trecho</summary><pre>export function getHealth(): Promise&lt;Health&gt; {</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Diferença entre a arquitetura descrita e a encontrada</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">descrito</th><th scope="col">encontrado</th></tr></thead><tbody><tr><td class="">README: features/texts/ escolhe e gera textos, e o servidor guarda a chave do LLM.</td><td class="">Os textos e perguntas são fixos em texts.ts; não foi encontrada chamada a modelo de linguagem.</td></tr></tbody></table></div>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L38" target="_blank" rel="noopener noreferrer">README.md:38</a><details class="trecho"><summary>trecho</summary><pre>texts/             choosing and generating texts</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L14" target="_blank" rel="noopener noreferrer">apps/web/src/features/texts/pick.ts:14</a><details class="trecho"><summary>trecho</summary><pre>import { READING_TEXTS, SCREEN_MARK, TEXT_TITLES</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Diferença entre a arquitetura descrita e a encontrada</h3><span class="sinal">sinal a conferir</span></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<div class="rolagem"><table><thead><tr><th scope="col">descrito</th><th scope="col">encontrado</th></tr></thead><tbody><tr><td class="">docs/claims.md: o produto descreve como a pessoa leu e não faz triagem nem estima risco de dislexia.</td><td class="">Os textos da interface apresentam o produto como &quot;Triagem de dislexia&quot;, conforme a decisão 0007, marcada no código como proposta.</td></tr></tbody></table></div>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/claims.md#L7" target="_blank" rel="noopener noreferrer">docs/claims.md:7</a><details class="trecho"><summary>trecho</summary><pre>It does not diagnose, screen for, or estimate the risk of dyslexia or any other condition.</pre></details></li><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L31" target="_blank" rel="noopener noreferrer">apps/web/src/i18n/claims.ts:31</a><details class="trecho"><summary>trecho</summary><pre>productKind: &#39;Triagem de dislexia · protótipo em validação&#39;,</pre></details></li></ul>
+</article></div>
 </details>
 </section><section class="parte" id="parte-higiene">
-<details><summary><h2>Submissão e segredos</h2><span class="contagem">0 registros</span></summary>
-<div class="conteudo"><p class="vazio">Nada registrado nesta parte</p></div>
+<details><summary><h2>Submissão e segredos</h2><span class="contagem">6 registros</span></summary>
+<div class="conteudo"><article class="bloco">
+<header><h3>Nenhum segredo encontrado pelos padrões da varredura</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+
+
+</article><article class="bloco">
+<header><h3>README</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+<p class="valor">README.md, 75 linhas</p>
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L1" target="_blank" rel="noopener noreferrer">README.md:1</a><details class="trecho"><summary>trecho</summary><pre># Dyssolution</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Instruções de execução no README</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+
+<ul class="evidencias" aria-label="Evidências"><li><a class="mono" href="https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L16" target="_blank" rel="noopener noreferrer">README.md:16</a><details class="trecho"><summary>trecho</summary><pre>npm install</pre></details></li></ul>
+</article><article class="bloco">
+<header><h3>Descrição do projeto no formulário</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+
+
+</article><article class="bloco">
+<header><h3>Vídeo no formulário</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">●</span>verificado</span></p>
+
+
+
+</article><article class="bloco">
+<header><h3>Link da demo no formulário</h3></header>
+<p class="linha-estado"><span class="estado"><span class="marcador" aria-hidden="true">–</span>não informado</span></p>
+
+
+
+</article></div>
 </details>
 </section>
 <section class="parte" id="parte-nao_verificado">
-<details><summary><h2>Não foi possível verificar</h2><span class="contagem">5 registros</span></summary>
-<div class="conteudo"><ul class="nao-verificado"><li><strong>Commit de corte</strong><p>repositório sem acesso: lucasrabay/dyssolution</p></li><li><strong>Registro do GitHub</strong><p>repositório sem acesso: lucasrabay/dyssolution</p></li><li><strong>Leitura do código</strong><p>a etapa falhou</p></li><li><strong>Promessas da equipe</strong><p>a etapa falhou</p></li><li><strong>Teste de uso</strong><p>a etapa falhou</p></li></ul></div>
+<details><summary><h2>Não foi possível verificar</h2><span class="contagem">3 registros</span></summary>
+<div class="conteudo"><ul class="nao-verificado"><li><strong>Subida local</strong><p>o projeto não abre página web: npm error command sh -c node --watch --env-file-if-exists=.env src/server.ts</p></li><li><strong>Rastreamento do olhar com webcam e rosto reais</strong><p>O container não tem webcam nem pessoa diante da câmera; o fluxo completo foi percorrido com &#96;?sim=1&#96;.</p></li><li><strong>Medida da voz na leitura em voz alta com fala real</strong><p>O container não tem microfone nem pessoa lendo; os valores de voz da sessão testada são simulados.</p></li></ul></div>
 </details>
 </section>
 <footer class="parte rodape" id="como-foi-gerado">
@@ -236,7 +748,7 @@ td .detalhe { display: block; color: var(--texto-3); font-size: 0.85em; }
 <div class="conteudo">
 <div class="rolagem"><table>
 <thead><tr><th scope="col">Etapa</th><th scope="col">Situação</th><th scope="col">Duração</th><th scope="col">Onde parou</th></tr></thead>
-<tbody><tr><th scope="row">Build</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Composição do repositório</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Cópia entre equipes</th><td>concluída</td><td class="mono">7 s</td><td></td></tr><tr><th scope="row">Commit de corte</th><td>não concluída</td><td class="mono">1 s</td><td>lendo lucasrabay/dyssolution no GitHub<span class="detalhe">repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Deploy</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Sinais de fachada no código</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Registro do GitHub</th><td>não concluída</td><td class="mono">1 s</td><td>lendo lucasrabay/dyssolution no GitHub<span class="detalhe">repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Leitura do código</th><td>não concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Leitura do código: conferência</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência leitor: dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Linha do tempo</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Promessas da equipe</th><td>não concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Promessas da equipe: conferência</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência promessas: dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Segredos versionados</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Projetos parecidos</th><td>concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Projetos parecidos: conferência</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Requisitos de submissão</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr><tr><th scope="row">Teste de uso</th><td>não concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Teste de uso: conferência</th><td>não concluída</td><td class="mono">0 s</td><td><span class="detalhe">dependência uso: dependência promessas.conferido: dependência promessas: dependência corte: repositório sem acesso: lucasrabay/dyssolution</span></td></tr></tbody>
+<tbody><tr><th scope="row">Build</th><td>concluída</td><td class="mono">35 s</td><td></td></tr><tr><th scope="row">Composição do repositório</th><td>concluída</td><td class="mono">3 s</td><td></td></tr><tr><th scope="row">Cópia entre equipes</th><td>concluída</td><td class="mono">1 s</td><td></td></tr><tr><th scope="row">Commit de corte</th><td>concluída</td><td class="mono">4 s</td><td></td></tr><tr><th scope="row">Deploy</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Sinais de fachada no código</th><td>concluída</td><td class="mono">3 s</td><td></td></tr><tr><th scope="row">Registro do GitHub</th><td>concluída</td><td class="mono">3 s</td><td></td></tr><tr><th scope="row">Leitura do código</th><td>concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Leitura do código: conferência</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Linha do tempo</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Promessas da equipe</th><td>concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Promessas da equipe: conferência</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Segredos versionados</th><td>concluída</td><td class="mono">3 s</td><td></td></tr><tr><th scope="row">Projetos parecidos</th><td>concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Projetos parecidos: conferência</th><td>concluída</td><td class="mono">0 s</td><td></td></tr><tr><th scope="row">Requisitos de submissão</th><td>concluída</td><td class="mono">3 s</td><td></td></tr><tr><th scope="row">Teste de uso</th><td>concluída</td><td class="mono">–</td><td></td></tr><tr><th scope="row">Teste de uso: conferência</th><td>concluída</td><td class="mono">0 s</td><td></td></tr></tbody>
 </table></div>
 <p><span class="mono">0</span> afirmações descartadas por falta de prova.</p>
 </div>

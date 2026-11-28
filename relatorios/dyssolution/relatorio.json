@@ -11,47 +11,47 @@
     "resumo": "\"Para que nenhuma criança passe anos achando que o problema é ela, quando só precisava ser vista a tempo.\""
   },
   "geracao": {
-    "horario": "2026-11-28T19:38:26.487Z",
+    "horario": "2026-11-28T20:06:38.261Z",
     "modo": "final",
     "janela": {
       "inicio": "2026-11-28T09:20:00-03:00",
       "fim": "2026-11-28T16:05:59-03:00"
     },
-    "commit": null,
-    "commit_em": null,
+    "commit": "842d1746d402f7ea648bd390a3e9c42d6489ebec",
+    "commit_em": "2026-11-28T18:46:10Z",
     "etapas": {
       "build": {
         "titulo": "Build",
         "coluna": "build",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 35148
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "composicao": {
         "titulo": "Composição do repositório",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 3381
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "copia": {
         "titulo": "Cópia entre equipes",
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4874,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 6571
+          "execucao_ms": 588
         },
         "parou_em": null,
         "erro": null
@@ -59,23 +59,23 @@
       "corte": {
         "titulo": "Commit de corte",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 609
+          "execucao_ms": 4233
         },
-        "parou_em": "lendo lucasrabay/dyssolution no GitHub",
-        "erro": "repositório sem acesso: lucasrabay/dyssolution"
+        "parou_em": null,
+        "erro": null
       },
       "deploy": {
         "titulo": "Deploy",
         "coluna": "fatos",
         "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4532,
+          "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 1
         },
         "parou_em": null,
         "erro": null
@@ -83,31 +83,31 @@
       "fachada": {
         "titulo": "Sinais de fachada no código",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 3411
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "github": {
         "titulo": "Registro do GitHub",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
-          "espera_ms": 4534,
+          "espera_ms": 1,
           "preparo_ms": 0,
-          "execucao_ms": 627
+          "execucao_ms": 2531
         },
-        "parou_em": "lendo lucasrabay/dyssolution no GitHub",
-        "erro": "repositório sem acesso: lucasrabay/dyssolution"
+        "parou_em": null,
+        "erro": null
       },
       "leitor": {
         "titulo": "Leitura do código",
         "coluna": "leitor",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": null,
         "parou_em": null,
         "erro": null
@@ -115,31 +115,31 @@
       "leitor.conferido": {
         "titulo": "Leitura do código: conferência",
         "coluna": "conferidor",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 105
         },
         "parou_em": null,
-        "erro": "dependência leitor: dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "linha-do-tempo": {
         "titulo": "Linha do tempo",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 145
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "promessas": {
         "titulo": "Promessas da equipe",
         "coluna": "leitor",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": null,
         "parou_em": null,
         "erro": null
@@ -147,26 +147,26 @@
       "promessas.conferido": {
         "titulo": "Promessas da equipe: conferência",
         "coluna": "conferidor",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 48
         },
         "parou_em": null,
-        "erro": "dependência promessas: dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "segredos": {
         "titulo": "Segredos versionados",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 3401
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "similares": {
         "titulo": "Projetos parecidos",
@@ -191,19 +191,19 @@
       "submissao": {
         "titulo": "Requisitos de submissão",
         "coluna": "fatos",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 3385
         },
         "parou_em": null,
-        "erro": "dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       },
       "uso": {
         "titulo": "Teste de uso",
         "coluna": "uso",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": null,
         "parou_em": null,
         "erro": null
@@ -211,14 +211,14 @@
       "uso.conferido": {
         "titulo": "Teste de uso: conferência",
         "coluna": "conferidor",
-        "situacao": "falhou",
+        "situacao": "pronto",
         "relogio": {
           "espera_ms": 0,
           "preparo_ms": 0,
-          "execucao_ms": 0
+          "execucao_ms": 20
         },
         "parou_em": null,
-        "erro": "dependência uso: dependência promessas.conferido: dependência promessas: dependência corte: repositório sem acesso: lucasrabay/dyssolution"
+        "erro": null
       }
     }
   },
@@ -227,22 +227,1367 @@
       "estado": "nao_informado"
     },
     "build": {
-      "estado": "nao_testavel",
-      "motivo": "a etapa Build não terminou"
+      "estado": "verificado"
     },
     "fluxo": {
-      "estado": "nao_testavel",
-      "motivo": "a etapa Teste de uso: conferência não terminou"
+      "estado": "falhou",
+      "erro": "9 de 10 passos funcionaram; o passo 1 falhou: Error: ENOENT: no such file or directory, watch '/projeto/apps/api/.env'"
     },
     "ia": {
-      "estado": "nao_testavel",
-      "motivo": "a etapa Leitura do código: conferência não terminou"
+      "estado": "verificado"
     }
   },
-  "roteiro": [],
-  "declaracoes": [],
+  "roteiro": [
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-0",
+      "n": 0,
+      "acao": "No repositório, instale o projeto: npm ci --loglevel=http || npm install --loglevel=http && npm run build",
+      "esperado": "Os comandos dos passos seguintes rodam no terminal, na pasta do projeto",
+      "evidencias": []
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-2",
+      "n": 2,
+      "acao": "Com a interface do `npm run dev` ainda no ar, rode `node apps/api/src/server.ts` e abra `http://localhost:5273/?sim=1&short=1`",
+      "esperado": "A API passou a responder e a tela de configuração mostrou sensores, contexto, faixa de idade e ano escolar. As telas foram operadas em Chromium headless por script, com as opções que vêm marcadas.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-11.txt",
+          "linha": 19,
+          "linha_fim": null,
+          "trecho": "[api] listening on http://localhost:8787",
+          "link": "capturas/uso/comando-11.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-11.txt",
+          "linha": 34,
+          "linha_fim": null,
+          "trecho": "Configure antes de entregar o aparelho à pessoa avaliada. O tempo estimado aparece ao lado.",
+          "link": "capturas/uso/comando-11.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-3",
+      "n": 3,
+      "acao": "Clique em `Sessão curta de teste` e em `Continuar (demonstração)`",
+      "esperado": "Passou pela tela de consentimento e chegou à etapa 1, com calibração simulada e dicas para quem vai ler.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-14.txt",
+          "linha": 5,
+          "linha_fim": null,
+          "trecho": "Calibração simulada (sem câmera).",
+          "link": "capturas/uso/comando-14.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-14.txt",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "Óculos: se lê bem sem eles, tire-os agora. Se precisa deles para ler, fique com eles.",
+          "link": "capturas/uso/comando-14.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-4",
+      "n": 4,
+      "acao": "Clique em `Continuar` e em `Começar`, aguarde o fim da calibração e abra `Para quem aplica`",
+      "esperado": "Com olhar simulado, a tela mostrou exatidão de 0,1°, precisão de 0,4° e 5 de 5 pontos de conferência.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-18.txt",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "Exatidão (erro médio)",
+          "link": "capturas/uso/comando-18.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-18.txt",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "Olhar simulado, sem câmera: números de teste, não de uma pessoa.",
+          "link": "capturas/uso/comando-18.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-5",
+      "n": 5,
+      "acao": "Clique em `Continuar` e em `Começar com um texto de aquecimento`, aperte `Enter` no fim de cada tela e responda à pergunta com `2`",
+      "esperado": "Apareceram o texto de aquecimento, um texto em três telas e uma pergunta com três alternativas. No modo simulado não houve fala.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-20.txt",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "O que o cachorro tinha na boca?",
+          "link": "capturas/uso/comando-20.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-21.txt",
+          "linha": 2,
+          "linha_fim": null,
+          "trecho": "Muito bem! Você leu todos os textos.",
+          "link": "capturas/uso/comando-21.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-6",
+      "n": 6,
+      "acao": "Clique em `Continuar` e em `Começar` na leitura silenciosa, aperte `Enter` no fim de cada tela e responda à pergunta com `2`",
+      "esperado": "Apareceram o texto em duas telas e uma pergunta com três alternativas.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-21.txt",
+          "linha": 6,
+          "linha_fim": null,
+          "trecho": "Onde o chapéu parou?",
+          "link": "capturas/uso/comando-21.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-7",
+      "n": 7,
+      "acao": "Clique em `Continuar` para ver a tela final do participante",
+      "esperado": "A tela agradece e pede que a pessoa chame o adulto.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-23.txt",
+          "linha": 3,
+          "linha_fim": null,
+          "trecho": "Parabéns, você terminou!",
+          "link": "capturas/uso/comando-23.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-8",
+      "n": 8,
+      "acao": "Segure o botão `Sou o adulto: continuar` por um segundo e veja o resultado",
+      "esperado": "A tela mostrou o aviso de dados simulados, a frase de que não houve indicadores, a orientação e os botões de download. Não mostrou tempos, medidas por linha nem reprodução da leitura.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-24.txt",
+          "linha": 11,
+          "linha_fim": null,
+          "trecho": "Esta leitura não apresentou indicadores associados à dislexia.",
+          "link": "capturas/uso/comando-24.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-9",
+      "n": 9,
+      "acao": "Clique em `Baixar relatório (PDF)`",
+      "esperado": "Foi baixado um PDF de duas páginas com resultado, medidas e referências, tempo total, tempo por linha e qualidade da medição.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-26.txt",
+          "linha": 2,
+          "linha_fim": null,
+          "trecho": "download: relatorio-triagem-dislexia-2026-11-28.pdf",
+          "link": "capturas/uso/comando-26.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-28.txt",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "Relatório de triagem de dislexia",
+          "link": "capturas/uso/comando-28.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-10",
+      "n": 10,
+      "acao": "Abra `http://localhost:5273/?short=1`, clique em `Começar avaliação` e em `Continuar (demonstração)` para ver a verificação sem simulação",
+      "esperado": "Com a câmera sintética do Chromium (sem rosto), a tela mostrou rosto, distância, luz, quadros por segundo e microfone. Pediu que a pessoa olhasse para a tela e manteve `Continuar` desabilitado, com a opção `Continuar mesmo assim`.",
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-34.txt",
+          "linha": 18,
+          "linha_fim": null,
+          "trecho": "Não encontramos seu rosto. Olhe para a tela.",
+          "link": "capturas/uso/comando-34.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-34.txt",
+          "linha": 24,
+          "linha_fim": null,
+          "trecho": "'BUTTON:button Continuar [desabilitado]',",
+          "link": "capturas/uso/comando-34.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    }
+  ],
+  "declaracoes": [
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/camera.ts",
+          "linha": 5,
+          "linha_fim": null,
+          "trecho": "return navigator.mediaDevices.getUserMedia({",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/camera.ts#L5",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 131,
+          "linha_fim": null,
+          "trecho": "const result = this.landmarker.detectForVideo(video, timestamp)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/audio/vad.ts",
+          "linha": 49,
+          "linha_fim": null,
+          "trecho": "db = 10 * Math.log10(sum / buf.length + 1e-12)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L49",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/OralReadingModule.tsx",
+          "linha": 110,
+          "linha_fim": null,
+          "trecho": "const vad = await startVad()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L110",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P1",
+      "obs": "A câmera é aberta com getUserMedia e processada pelo FaceLandmarker; a voz é medida por nível de energia do microfone, sem reconhecimento de palavras; os textos em português estão em texts.ts.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "O Dyssolution é um app que roda no navegador e usa a webcam de um notebook comum para acompanhar o olhar e a voz de quem lê um texto curto em português.",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 3,
+        "linha_fim": null,
+        "trecho": "O Dyssolution é um app que roda no navegador e usa a webcam de um notebook comum para acompanhar o olhar e a voz de quem lê um texto curto em português.",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "parcial",
+      "no_uso": {
+        "estado": "falhou",
+        "erro": "A tela de resultado não mostrou as medidas. O PDF trouxe tempo total e tempo por linha; não foi encontrada nele a contagem de voltas dos olhos dentro do texto (há \"retornos de linha\") nem a indicação de onde a leitura travou."
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/pdfContent.ts",
+          "linha": 126,
+          "linha_fim": null,
+          "trecho": "lineTimes(x.lineTimesMs, lang),",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfContent.ts#L126",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/strings.ts",
+          "linha": 274,
+          "linha_fim": null,
+          "trecho": "rpGazeLine: 'Leitura silenciosa: {fix} fixações, duração média {ms} ms, {sweeps} retornos de linha",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/strings.ts#L274",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/analysis/metrics.ts",
+          "linha": 114,
+          "linha_fim": null,
+          "trecho": "regressionCount: count('regression'),",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/analysis/metrics.ts#L114",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/OperatorResult.tsx",
+          "linha": 3,
+          "linha_fim": null,
+          "trecho": "// times per line, measurement quality, referral wording) goes in the PDF",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L3",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P2",
+      "obs": "O comentário da tela de resultado diz que os detalhes técnicos, incluindo tempos por linha, vão para o relatório em PDF.",
+      "existe": "O PDF traz o tempo total e o tempo por linha de cada leitura e, para a leitura silenciosa, o número de fixações e de retornos de linha.",
+      "falta": "A contagem de voltas dos olhos (regressionCount) é calculada, mas não foi encontrada em tela nem no PDF; não foi encontrada marcação de onde a leitura travou. A tela de resultado não mostra os tempos, que ficam no PDF.",
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Ao final, mostra como foi a leitura: o tempo total, o tempo em cada linha, quantas vezes os olhos voltaram e onde a leitura travou.",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 3,
+        "linha_fim": null,
+        "trecho": "Ao final, mostra como foi a leitura: o tempo total, o tempo em cada linha, quantas vezes os olhos voltaram e onde a leitura travou.",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/targets.ts",
+          "linha": 14,
+          "linha_fim": null,
+          "trecho": "export const CALIBRATION_POINTS: readonly Point[] = [",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/targets.ts#L14",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/CalibrationFlow.tsx",
+          "linha": 473,
+          "linha_fim": null,
+          "trecho": "for (const point of CALIBRATION_POINTS) {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L473",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/CalibrationFlow.tsx",
+          "linha": 340,
+          "linha_fim": null,
+          "trecho": "<div><dt>{s.calAccuracy}</dt><dd className=\"sess-metric-big\">{deg(o.accuracyDeg)}</dd></div>",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L340",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P3",
+      "obs": "CALIBRATION_POINTS tem 13 pontos, percorridos na calibração; o erro é exibido em graus numa área de detalhes para o adulto.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "o rastreamento do olhar no navegador, com calibração de 13 pontos e o erro da medida mostrado em graus;",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 7,
+        "linha_fim": null,
+        "trecho": "o rastreamento do olhar no navegador, com calibração de 13 pontos e o erro da medida mostrado em graus;",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/EnvironmentCheck.tsx",
+          "linha": 183,
+          "linha_fim": null,
+          "trecho": "if (live.light === 'escuro') return s.coachDark",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L183",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/EnvironmentCheck.tsx",
+          "linha": 161,
+          "linha_fim": null,
+          "trecho": "light: est ? assessLight(lightLevel()) : null,",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L161",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/EnvironmentCheck.tsx",
+          "linha": 190,
+          "linha_fim": null,
+          "trecho": "if (needsMic && mic === 'running' && !live.micHeard) return s.coachMic",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/EnvironmentCheck.tsx#L190",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P4",
+      "obs": "A tela avalia rosto, distância, luz, taxa de quadros e microfone e escolhe uma dica conforme o problema detectado.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "a verificação de câmera, luz e microfone, com dicas para quem vai ler;",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 8,
+        "linha_fim": null,
+        "trecho": "a verificação de câmera, luz e microfone, com dicas para quem vai ler;",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/app/flow.tsx",
+          "linha": 30,
+          "linha_fim": null,
+          "trecho": "'oralReading',",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L30",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/texts/pick.ts",
+          "linha": 18,
+          "linha_fim": null,
+          "trecho": "export function textSetFor(setup: Pick<Setup, 'ageBand' | 'schoolYear'>): TextSetId {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L18",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/texts/pick.ts",
+          "linha": 21,
+          "linha_fim": null,
+          "trecho": "if (setup.ageBand === '6-9') return year !== null && year >= 4 ? 'grades4to5' : 'grade3'",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L21",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P5",
+      "obs": "O fluxo tem as etapas de leitura em voz alta e silenciosa (a silenciosa exige câmera); o conjunto de textos é escolhido por faixa etária e ano escolar.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "a leitura em voz alta e em silêncio, com textos escolhidos pelo ano escolar",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 9,
+        "linha_fim": null,
+        "trecho": "a leitura em voz alta e em silêncio, com textos escolhidos pelo ano escolar",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/OralReadingModule.tsx",
+          "linha": 157,
+          "linha_fim": null,
+          "trecho": "setPhase(measured.question ? { k: 'question', text: it.text } : { k: 'between', text: it.text })",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L157",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/SilentReadingModule.tsx",
+          "linha": 88,
+          "linha_fim": null,
+          "trecho": "setPhase({ k: text.question ? 'question' : 'done', result })",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/SilentReadingModule.tsx#L88",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/texts/texts.ts",
+          "linha": 81,
+          "linha_fim": null,
+          "trecho": "{ prompt: 'O que o cachorro tinha na boca?'",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/texts.ts#L81",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P6",
+      "obs": "Cada texto medido tem uma pergunta de três opções; o aquecimento e os textos cortados por `?short=1` não têm pergunta.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "uma pergunta depois de cada texto",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 9,
+        "linha_fim": null,
+        "trecho": "uma pergunta depois de cada texto",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "parcial",
+      "no_uso": {
+        "estado": "falhou",
+        "erro": "A tela de resultado da sessão não mostrou reprodução linha por linha. O componente de reprodução aparece no código só em `ObserverWindow.tsx`, e a rota `#/observer/replay` o mostra com textos pré-gravados."
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/ObserverWindow.tsx",
+          "linha": 33,
+          "linha_fim": null,
+          "trecho": "<ReadingReplay text={t} provenance={result.provenance} />",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/ObserverWindow.tsx#L33",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/OralReadingModule.tsx",
+          "linha": 259,
+          "linha_fim": null,
+          "trecho": "<Button variant=\"secondary\" onClick={() => setReplay(replayItems)}>",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L259",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/OperatorResult.tsx",
+          "linha": 3,
+          "linha_fim": null,
+          "trecho": "// times per line, measurement quality, referral wording) goes in the PDF",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L3",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/ReadingReplay.tsx",
+          "linha": 29,
+          "linha_fim": null,
+          "trecho": "export function ReadingReplay({ text, title, provenance }: ReadingReplayProps) {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/ReadingReplay.tsx#L29",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P7",
+      "obs": null,
+      "existe": "Há tela de resultado; há um componente de reprodução linha por linha (ReadingReplay), aberto na rota #/observer/replay com textos pré-gravados, e um botão de replay nas telas de transição entre textos.",
+      "falta": "A tela de resultado (OperatorResult) não importa nem renderiza o ReadingReplay ou outra reprodução da leitura.",
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "a tela de resultado, com a leitura reproduzida linha por linha",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 10,
+        "linha_fim": null,
+        "trecho": "a tela de resultado, com a leitura reproduzida linha por linha",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/OperatorResult.tsx",
+          "linha": 122,
+          "linha_fim": null,
+          "trecho": "await downloadReportPdf(content, qrText, `${t.pdfFile}-${record.startedAt.slice(0, 10)}`)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/OperatorResult.tsx#L122",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/pdfReport.ts",
+          "linha": 32,
+          "linha_fim": null,
+          "trecho": "const doc = await PDFDocument.create()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfReport.ts#L32",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P8",
+      "obs": "O botão da tela de resultado monta o conteúdo e gera o PDF no navegador com pdf-lib.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "um relatório em PDF",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 10,
+        "linha_fim": null,
+        "trecho": "um relatório em PDF",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "research/notebooks/ablation_eval.py",
+          "linha": 1,
+          "linha_fim": null,
+          "trecho": "ETDD70 ablation, step 4: does the line-level gaze add to total reading time?",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L1",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/notebooks/ablation_eval.py",
+          "linha": 66,
+          "linha_fim": null,
+          "trecho": "A_FEATURES = [\"log_totalReadingMs\"]",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L66",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/ablation/extract.ts",
+          "linha": 389,
+          "linha_fim": null,
+          "trecho": "const analysis = analyzeRecording(samples, lines, GEOMETRY, PIPELINES[p])",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/ablation/extract.ts#L389",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P9",
+      "obs": "Scripts em research/ rodam o pipeline do produto sobre o ETDD70 e comparam um modelo só com tempo total com modelos de olhar; os dados por criança não estão no repositório.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "uma análise sobre o conjunto de dados ETDD70 que compara o olhar com o tempo de leitura sozinho.",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 11,
+        "linha_fim": null,
+        "trecho": "uma análise sobre o conjunto de dados ETDD70 que compara o olhar com o tempo de leitura sozinho.",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "research/findings/G2-ablation-etdd70.md",
+          "linha": 153,
+          "linha_fim": null,
+          "trecho": "| 30/s, 0.4° | 0.92 (0.81–0.97) | 43 | 0.90 (0.73–0.98) |",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L153",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/findings/G2-ablation-etdd70.md",
+          "linha": 5,
+          "linha_fim": null,
+          "trecho": "the numbers below have not been reproduced by a second person.",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L5",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/notebooks/ablation_eval.py",
+          "linha": 156,
+          "linha_fim": null,
+          "trecho": "def cross_validated(X: np.ndarray, y: np.ndarray, folds: int, repeats: int, seed: int = 0)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L156",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P10",
+      "obs": "O documento registra AUC 0,92 contra 0,90 a 30/s com 0,4° e intervalos da diferença que incluem zero; as linhas por criança não estão no repositório e o texto diz que os números não foram reproduzidos por uma segunda pessoa.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "On ETDD70, gaze plus reading time separated the two groups better than reading time alone at lab quality and at the noise level of the steadier of our two estimators, but 44 children are too few to confirm the gain or to rule it out.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "research/findings/G2-ablation-etdd70.md",
+        "linha": 9,
+        "linha_fim": null,
+        "trecho": "On ETDD70, gaze plus reading time separated the two groups better than reading time alone at lab quality and at the noise level of the steadier of our two estimators, but 44 children are too few to confirm the gain or to rule it out.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/G2-ablation-etdd70.md#L9",
+        "conferida": "conferidor"
+      },
+      "classe": "resultado"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 50,
+          "linha_fim": null,
+          "trecho": "baseOptions: { modelAssetPath: MODEL_PATH, delegate },",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L50",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/audio/vad.ts",
+          "linha": 46,
+          "linha_fim": null,
+          "trecho": "analyser.getFloatTimeDomainData(buf)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L46",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/api.ts",
+          "linha": 13,
+          "linha_fim": null,
+          "trecho": "return getJson<Health>('/api/health')",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L13",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P11",
+      "obs": "O modelo de rosto, o detector de voz e a geração do PDF rodam no navegador; a única função de chamada ao servidor é um GET de /api/health.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Tudo é processado no próprio aparelho",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 12,
+        "linha_fim": null,
+        "trecho": "Tudo é processado no próprio aparelho",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 246,
+          "linha_fim": null,
+          "trecho": "await attachStream(el, stream)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L246",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 131,
+          "linha_fim": null,
+          "trecho": "const result = this.landmarker.detectForVideo(video, timestamp)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "e2e/helpers.ts",
+          "linha": 39,
+          "linha_fim": null,
+          "trecho": "expect(externalRequests, 'requests to other hosts').toEqual([])",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/e2e/helpers.ts#L39",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P12",
+      "obs": "Não foram encontrados MediaRecorder nem envio de quadros no código do app; o vídeo vai para um elemento <video> local e para os estimadores.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "o vídeo nunca sai do navegador e nunca é gravado.",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 12,
+        "linha_fim": null,
+        "trecho": "o vídeo nunca sai do navegador e nunca é gravado.",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/audio/vad.ts",
+          "linha": 33,
+          "linha_fim": null,
+          "trecho": "const analyser = ctx.createAnalyser()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/audio/vad.ts#L33",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze-webgazer/src/WebGazerProvider.ts",
+          "linha": 146,
+          "linha_fim": null,
+          "trecho": "eyes = (await tracker.getEyePatches(video, canvas, canvas.width, canvas.height)) || null",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L146",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/api.ts",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "const res = await fetch(path)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L7",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P13",
+      "obs": "O áudio é analisado por um AnalyserNode em memória e os quadros pelos estimadores locais; não foi encontrado envio de nenhum dos dois.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Camera frames and sound from the microphone are analysed on the device and never sent to the server or to anyone else.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "docs/privacy.md",
+        "linha": 7,
+        "linha_fim": null,
+        "trecho": "Camera frames and sound from the microphone are analysed on the device and never sent to the server or to anyone else.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/privacy.md#L7",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "const MODEL_PATH = `${ASSET_BASE}models/face_landmarker.task`",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L23",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze-webgazer/src/WebGazerProvider.ts",
+          "linha": 45,
+          "linha_fim": null,
+          "trecho": "script.src = `${VENDOR}/webgazer.js`",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L45",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/index.html",
+          "linha": 18,
+          "linha_fim": null,
+          "trecho": "<link rel=\"preload\" href=\"/fonts/public-sans/public-sans-latin-wght-normal.woff2\"",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/index.html#L18",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "e2e/helpers.ts",
+          "linha": 27,
+          "linha_fim": null,
+          "trecho": "if (new URL(url).origin !== origin) externalRequests.push(url)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/e2e/helpers.ts#L27",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P14",
+      "obs": "Modelo, wasm, WebGazer e fontes são carregados da própria origem; o download do modelo no script de preparação ocorre na instalação, e há verificação e2e de requisições externas.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "No third-party scripts, fonts, analytics or model downloads at run time.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "docs/privacy.md",
+        "linha": 12,
+        "linha_fim": null,
+        "trecho": "No third-party scripts, fonts, analytics or model downloads at run time.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/privacy.md#L12",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/i18n/claims.ts",
+          "linha": 31,
+          "linha_fim": null,
+          "trecho": "productKind: 'Triagem de dislexia · protótipo em validação',",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L31",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/i18n/claims.ts",
+          "linha": 34,
+          "linha_fim": null,
+          "trecho": "indicatorsHeadline: 'Esta leitura apresentou indicadores associados à dislexia.',",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L34",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/i18n/claims.ts",
+          "linha": 33,
+          "linha_fim": null,
+          "trecho": "notDiagnosis: 'Isto não é um diagnóstico.',",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L33",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/scoring.ts",
+          "linha": 525,
+          "linha_fim": null,
+          "trecho": "const value = Math.round(100 * Math.sqrt(sws / sw))",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/scoring.ts#L525",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P15",
+      "obs": "Não há índice numérico na tela de resultado e há aviso de que não é diagnóstico; o app se apresenta como \"Triagem de dislexia\", informa se há \"indicadores associados à dislexia\" e calcula internamente um score que a tela não exibe.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "It is not a diagnostic tool and shows no dyslexia score.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 5,
+        "linha_fim": null,
+        "trecho": "It is not a diagnostic tool and shows no dyslexia score.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L5",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/outcome.ts",
+          "linha": 20,
+          "linha_fim": null,
+          "trecho": "export function outcomeOf(scored: Scored): Outcome {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/outcome.ts#L20",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/outcome.ts",
+          "linha": 13,
+          "linha_fim": null,
+          "trecho": "export const INDICATOR_IDS: readonly FeatureId[] = ['wcpm', 'silentWpm']",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/outcome.ts#L13",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P16",
+      "obs": "outcomeOf devolve 'unmeasurable', 'indicators' ou 'none'; os indicadores considerados são wcpm e silentWpm.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "`outcome.ts`: turns the scored record into one of: indicators found, none found, could not be measured.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "apps/web/src/features/results/README.md",
+        "linha": 12,
+        "linha_fim": null,
+        "trecho": "`outcome.ts`: turns the scored record into one of: indicators found, none found, could not be measured.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/README.md#L12",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 317,
+          "linha_fim": null,
+          "trecho": "for (const id of candidateIds()) startEstimator(id)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L317",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze-webgazer/src/index.ts",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "registerProvider('webgazer', () => new WebGazerProvider())",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/index.ts#L7",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/CalibrationFlow.tsx",
+          "linha": 532,
+          "linha_fim": null,
+          "trecho": "const validated = hopeless ? [] : trials.filter((t) => validationPasses(t.validation))",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L532",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/CalibrationFlow.tsx",
+          "linha": 399,
+          "linha_fim": null,
+          "trecho": "if (pa !== pb) return pb - pa",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L399",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P17",
+      "obs": "Os demais estimadores registrados são iniciados, calibrados nos mesmos quadros, testados com o ponto móvel se passam na validação e ordenados por percentual de linha certa e depois erro.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "The calibration starts every other registered estimator (WebGazer) as well, calibrates and validates them side by side on the same frames, runs the dot check on those that pass, and keeps the one with the higher share of right lines (then the lower error).",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "apps/web/src/features/session/README.md",
+        "linha": 42,
+        "linha_fim": null,
+        "trecho": "The calibration starts every other registered estimator (WebGazer) as well, calibrates and validates them side by side on the same frames, runs the dot check on those that pass, and keeps the one with the higher share of right lines (then the lower error).",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/README.md#L42",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "parcial",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/api/src/app.ts",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "app.get('/api/health', (c) => {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/app.ts#L9",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/api/src/server.ts",
+          "linha": 6,
+          "linha_fim": null,
+          "trecho": "serve({ fetch: app.fetch, port }, (info) => {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/server.ts#L6",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/api/.env.example",
+          "linha": 8,
+          "linha_fim": null,
+          "trecho": "# LLM_API_KEY=",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/.env.example#L8",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P18",
+      "obs": null,
+      "existe": "Servidor Hono em Node com uma rota, GET /api/health.",
+      "falta": "Nenhum código lê ou usa uma chave de LLM; a variável LLM_API_KEY aparece apenas comentada no .env.example.",
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "small server (Hono on Node); holds the LLM key",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 42,
+        "linha_fim": null,
+        "trecho": "small server (Hono on Node); holds the LLM key",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L42",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 165,
+          "linha_fim": null,
+          "trecho": "return params().get('sim') === '1'",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L165",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 240,
+          "linha_fim": null,
+          "trecho": "stream = canvas.captureStream(30)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L240",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 195,
+          "linha_fim": null,
+          "trecho": "if (simForced()) return 'synthetic'",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L195",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/reading/OralReadingModule.tsx",
+          "linha": 110,
+          "linha_fim": null,
+          "trecho": "const vad = await startVad()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/reading/OralReadingModule.tsx#L110",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P19",
+      "obs": "Com `?sim=1` a câmera é trocada por um canvas e o olhar por um provedor sintético; a leitura em voz alta continua chamando o microfone via startVad().",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "`?sim=1` runs the whole flow on simulated gaze, with no camera.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 64,
+        "linha_fim": null,
+        "trecho": "`?sim=1` runs the whole flow on simulated gaze, with no camera.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L64",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "parcial",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "research/findings/prototype-sessions.md",
+          "linha": 25,
+          "linha_fim": null,
+          "trecho": "| 2 | MacBook Air, fullscreen, head still | 30 | WebGazer | 89% | 17% | 7 |",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L25",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/findings/prototype-sessions.md",
+          "linha": 27,
+          "linha_fim": null,
+          "trecho": "| 3 | Windows laptop, not fullscreen | 12 to 15 | WebGazer | 100% | 18% | 8 |",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L27",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "research/findings/prototype-sessions.md",
+          "linha": 39,
+          "linha_fim": null,
+          "trecho": "**Screen size was never measured.** Width and distance were left at the defaults in all three sessions",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/findings/prototype-sessions.md#L39",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P20",
+      "obs": null,
+      "existe": "Há um registro de três sessões do protótipo com cerca de 30 amostras por segundo em um MacBook Air e 12 a 15 em um notebook Windows.",
+      "falta": "A tabela não traz medida do erro de cerca de 2°; o valor aparece afirmado em texto, e o registro diz que o tamanho da tela não foi medido. Os dados brutos das sessões não foram encontrados.",
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "The prototype reached about 30 samples per second and about 2° of error on a good laptop, and half that rate on a slower one.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "docs/claims.md",
+        "linha": 19,
+        "linha_fim": null,
+        "trecho": "The prototype reached about 30 samples per second and about 2° of error on a good laptop, and half that rate on a slower one.",
+        "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/claims.md#L19",
+        "conferida": "conferidor"
+      },
+      "classe": "resultado"
+    }
+  ],
   "nao_declarado": [],
   "uso": [
+    {
+      "tipo": "item",
+      "id": "build:instalacao",
+      "rotulo": "Instalação",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": "8 s",
+      "evidencias": [],
+      "obs": null
+    },
+    {
+      "tipo": "item",
+      "id": "build:compilacao",
+      "rotulo": "Compilação",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": "1 s",
+      "evidencias": [],
+      "obs": null
+    },
+    {
+      "tipo": "item",
+      "id": "build:subida",
+      "rotulo": "Subida local",
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "o projeto não abre página web: npm error command sh -c node --watch --env-file-if-exists=.env src/server.ts"
+      },
+      "valor": "3 s",
+      "evidencias": [],
+      "obs": null
+    },
     {
       "tipo": "item",
       "id": "deploy:responde",
@@ -251,50 +1596,584 @@
         "estado": "nao_informado"
       },
       "evidencias": []
-    }
-  ],
-  "ia": [],
-  "linha_do_tempo": [],
-  "origem": [],
-  "parecidos": [
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-1",
+      "n": 1,
+      "acao": "Rode `npm run dev` sem criar `apps/api/.env` e abra http://localhost:5273",
+      "observado": "A interface respondeu HTTP 200 na porta 5273, o processo da API encerrou com erro e `/api/health` respondeu 502. Teste feito com Node v22.23.5; o README pede 22.18 ou mais novo.",
+      "estado": {
+        "estado": "falhou",
+        "erro": "Error: ENOENT: no such file or directory, watch '/projeto/apps/api/.env'"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-04.txt",
+          "linha": 32,
+          "linha_fim": null,
+          "trecho": "Error: ENOENT: no such file or directory, watch '/projeto/apps/api/.env'",
+          "link": "capturas/uso/comando-04.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-04.txt",
+          "linha": 113,
+          "linha_fim": null,
+          "trecho": "HTTP/1.1 502 Bad Gateway",
+          "link": "capturas/uso/comando-04.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-38.txt",
+          "linha": 10,
+          "linha_fim": null,
+          "trecho": "Error: ENOENT: no such file or directory, watch '/projeto/apps/api/.env'",
+          "link": "capturas/uso/comando-38.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-2",
+      "n": 2,
+      "acao": "Com a interface do `npm run dev` ainda no ar, rode `node apps/api/src/server.ts` e abra `http://localhost:5273/?sim=1&short=1`",
+      "observado": "A API passou a responder e a tela de configuração mostrou sensores, contexto, faixa de idade e ano escolar. As telas foram operadas em Chromium headless por script, com as opções que vêm marcadas.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-11.txt",
+          "linha": 19,
+          "linha_fim": null,
+          "trecho": "[api] listening on http://localhost:8787",
+          "link": "capturas/uso/comando-11.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-11.txt",
+          "linha": 34,
+          "linha_fim": null,
+          "trecho": "Configure antes de entregar o aparelho à pessoa avaliada. O tempo estimado aparece ao lado.",
+          "link": "capturas/uso/comando-11.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-3",
+      "n": 3,
+      "acao": "Clique em `Sessão curta de teste` e em `Continuar (demonstração)`",
+      "observado": "Passou pela tela de consentimento e chegou à etapa 1, com calibração simulada e dicas para quem vai ler.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-14.txt",
+          "linha": 5,
+          "linha_fim": null,
+          "trecho": "Calibração simulada (sem câmera).",
+          "link": "capturas/uso/comando-14.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-14.txt",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "Óculos: se lê bem sem eles, tire-os agora. Se precisa deles para ler, fique com eles.",
+          "link": "capturas/uso/comando-14.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-4",
+      "n": 4,
+      "acao": "Clique em `Continuar` e em `Começar`, aguarde o fim da calibração e abra `Para quem aplica`",
+      "observado": "Com olhar simulado, a tela mostrou exatidão de 0,1°, precisão de 0,4° e 5 de 5 pontos de conferência.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-18.txt",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "Exatidão (erro médio)",
+          "link": "capturas/uso/comando-18.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-18.txt",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "Olhar simulado, sem câmera: números de teste, não de uma pessoa.",
+          "link": "capturas/uso/comando-18.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-5",
+      "n": 5,
+      "acao": "Clique em `Continuar` e em `Começar com um texto de aquecimento`, aperte `Enter` no fim de cada tela e responda à pergunta com `2`",
+      "observado": "Apareceram o texto de aquecimento, um texto em três telas e uma pergunta com três alternativas. No modo simulado não houve fala.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-20.txt",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "O que o cachorro tinha na boca?",
+          "link": "capturas/uso/comando-20.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-21.txt",
+          "linha": 2,
+          "linha_fim": null,
+          "trecho": "Muito bem! Você leu todos os textos.",
+          "link": "capturas/uso/comando-21.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-6",
+      "n": 6,
+      "acao": "Clique em `Continuar` e em `Começar` na leitura silenciosa, aperte `Enter` no fim de cada tela e responda à pergunta com `2`",
+      "observado": "Apareceram o texto em duas telas e uma pergunta com três alternativas.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-21.txt",
+          "linha": 6,
+          "linha_fim": null,
+          "trecho": "Onde o chapéu parou?",
+          "link": "capturas/uso/comando-21.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-7",
+      "n": 7,
+      "acao": "Clique em `Continuar` para ver a tela final do participante",
+      "observado": "A tela agradece e pede que a pessoa chame o adulto.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-23.txt",
+          "linha": 3,
+          "linha_fim": null,
+          "trecho": "Parabéns, você terminou!",
+          "link": "capturas/uso/comando-23.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-8",
+      "n": 8,
+      "acao": "Segure o botão `Sou o adulto: continuar` por um segundo e veja o resultado",
+      "observado": "A tela mostrou o aviso de dados simulados, a frase de que não houve indicadores, a orientação e os botões de download. Não mostrou tempos, medidas por linha nem reprodução da leitura.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-24.txt",
+          "linha": 11,
+          "linha_fim": null,
+          "trecho": "Esta leitura não apresentou indicadores associados à dislexia.",
+          "link": "capturas/uso/comando-24.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-9",
+      "n": 9,
+      "acao": "Clique em `Baixar relatório (PDF)`",
+      "observado": "Foi baixado um PDF de duas páginas com resultado, medidas e referências, tempo total, tempo por linha e qualidade da medição.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-26.txt",
+          "linha": 2,
+          "linha_fim": null,
+          "trecho": "download: relatorio-triagem-dislexia-2026-11-28.pdf",
+          "link": "capturas/uso/comando-26.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-28.txt",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "Relatório de triagem de dislexia",
+          "link": "capturas/uso/comando-28.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-10",
+      "n": 10,
+      "acao": "Abra `http://localhost:5273/?short=1`, clique em `Começar avaliação` e em `Continuar (demonstração)` para ver a verificação sem simulação",
+      "observado": "Com a câmera sintética do Chromium (sem rosto), a tela mostrou rosto, distância, luz, quadros por segundo e microfone. Pediu que a pessoa olhasse para a tela e manteve `Continuar` desabilitado, com a opção `Continuar mesmo assim`.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-34.txt",
+          "linha": 18,
+          "linha_fim": null,
+          "trecho": "Não encontramos seu rosto. Olhe para a tela.",
+          "link": "capturas/uso/comando-34.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-34.txt",
+          "linha": 24,
+          "linha_fim": null,
+          "trecho": "'BUTTON:button Continuar [desabilitado]',",
+          "link": "capturas/uso/comando-34.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
     {
       "tipo": "item",
-      "id": "similares:projeto_parecido-1",
-      "rotulo": "Lexplore (Lexplore School / Lexplore Home)",
+      "id": "uso:entrada_inesperada-1",
+      "rotulo": "Entrada inesperada: Câmera sintética sem rosto, seguindo com `Continuar mesmo assim` e iniciando a calibração",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-36.txt",
+          "linha": 11,
+          "linha_fim": null,
+          "trecho": "A câmera não conseguiu acompanhar bem o seu olhar",
+          "link": "capturas/uso/comando-36.txt",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-36.txt",
+          "linha": 16,
+          "linha_fim": null,
+          "trecho": "Continuar só com voz",
+          "link": "capturas/uso/comando-36.txt",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "A calibração terminou com a mensagem de que a câmera não acompanhou o olhar e ofereceu `Refazer calibração` ou `Continuar só com voz`."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:entrada_inesperada-2",
+      "rotulo": "Entrada inesperada: URL com `sim=banana`, `short=999` e `brand` de 5000 caracteres",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-37.txt",
+          "linha": 29,
+          "linha_fim": null,
+          "trecho": "tamanho do texto da pagina: 1631",
+          "link": "capturas/uso/comando-37.txt",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "A tela de configuração abriu normalmente."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:entrada_inesperada-3",
+      "rotulo": "Entrada inesperada: Rota inexistente `/api/nao-existe`",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-37.txt",
+          "linha": 4,
+          "linha_fim": null,
+          "trecho": "HTTP/1.1 404 Not Found",
+          "link": "capturas/uso/comando-37.txt",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "O servidor respondeu 404."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:bloqueio-1",
+      "rotulo": "Rastreamento do olhar com webcam e rosto reais",
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "O container não tem webcam nem pessoa diante da câmera; o fluxo completo foi percorrido com `?sim=1`."
+      },
+      "evidencias": [
+        {
+          "tipo": "log",
+          "caminho": "capturas/uso/comando-36.txt",
+          "linha": 14,
+          "linha_fim": null,
+          "trecho": "Para quem aplica: a câmera não conseguiu usar as imagens do rosto.",
+          "link": "capturas/uso/comando-36.txt",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "id": "uso:bloqueio-2",
+      "rotulo": "Medida da voz na leitura em voz alta com fala real",
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "O container não tem microfone nem pessoa lendo; os valores de voz da sessão testada são simulados."
+      },
+      "evidencias": []
+    }
+  ],
+  "ia": [
+    {
+      "tipo": "item",
+      "id": "composicao:sem-ia",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [],
+      "rotulo": "Nenhuma biblioteca de IA nas dependências e nenhuma linha de código que cite provedores de IA"
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:chamada_ia-1",
+      "rotulo": "Chamada a MediaPipe (modelo local no navegador)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 49,
+          "linha_fim": null,
+          "trecho": "return vision.FaceLandmarker.createFromOptions(fileset, {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L49",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 131,
+          "linha_fim": null,
+          "trecho": "const result = this.landmarker.detectForVideo(video, timestamp)",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L131",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "face_landmarker.task (FaceLandmarker)",
+      "obs": "Extrair pontos do rosto e das íris de cada quadro para estimar o olhar."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:chamada_ia-2",
+      "rotulo": "Chamada a WebGazer (modelo local no navegador)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze-webgazer/src/WebGazerProvider.ts",
+          "linha": 89,
+          "linha_fim": null,
+          "trecho": "this.tracker = new wg.tracker.TFFaceMesh()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L89",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze-webgazer/src/WebGazerProvider.ts",
+          "linha": 90,
+          "linha_fim": null,
+          "trecho": "this.regression = new wg.reg.RidgeReg()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze-webgazer/src/WebGazerProvider.ts#L90",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "TFFaceMesh + RidgeReg",
+      "obs": "Segundo estimador de olhar, comparado com o MediaPipe na calibração."
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "tipo": "item",
+      "id": "github:criado",
+      "rotulo": "Repositório criado",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": "28/11 09:45",
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/lucasrabay/dyssolution",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/lucasrabay/dyssolution",
+          "conferida": "script"
+        }
+      ],
+      "sinal": false
+    },
+    {
+      "tipo": "item",
+      "id": "github:push-forcado",
+      "rotulo": "Push forçado",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "Horário",
+            "Branch",
+            "Commit"
+          ],
+          "linhas": [
+            [
+              "28/11 13:03",
+              "core/session-v1",
+              "5bd7fe1"
+            ]
+          ]
+        }
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/lucasrabay/dyssolution",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/lucasrabay/dyssolution",
+          "conferida": "script"
+        }
+      ],
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "linha-do-tempo:maior",
+      "rotulo": "Commit muito grande",
       "estado": {
         "estado": "verificado"
       },
       "evidencias": [
         {
           "tipo": "url",
-          "caminho": "https://lexplore.com/lexplore-assessment",
+          "caminho": "https://github.com/lucasrabay/dyssolution/commit/ba2397a5ebdbdf5d4d0346d2ffdf3332b33004f3",
           "linha": null,
           "linha_fim": null,
           "trecho": null,
-          "link": "https://lexplore.com/lexplore-assessment",
+          "link": "https://github.com/lucasrabay/dyssolution/commit/ba2397a5ebdbdf5d4d0346d2ffdf3332b33004f3",
+          "conferida": "script"
+        }
+      ],
+      "valor": "ba2397a, 6238 linhas adicionadas em 75 arquivos, de 40333 no histórico",
+      "obs": "4079 linhas fora de arquivos de trava e gerados",
+      "sinal": true
+    }
+  ],
+  "origem": [
+    {
+      "tipo": "item",
+      "id": "copia:arquivos-iguais",
+      "rotulo": "Nenhum arquivo igual ao de outra equipe nesta rodada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [],
+      "obs": "19 equipes comparadas; só conteúdo idêntico depois de normalizar espaços"
+    }
+  ],
+  "parecidos": [
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-1",
+      "rotulo": "Lexplore",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://www.lexplore.com/",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://www.lexplore.com/",
           "conferida": "conferidor"
         },
         {
           "tipo": "url",
-          "caminho": "https://lexplore.com/flex",
+          "caminho": "https://info.lexplore.com/en/support/the-complete-guide-of-lexplores-results",
           "linha": null,
           "linha_fim": null,
           "trecho": null,
-          "link": "https://lexplore.com/flex",
-          "conferida": "conferidor"
-        },
-        {
-          "tipo": "url",
-          "caminho": "https://info.lexplore.com/en/support/guide-web-assessment",
-          "linha": null,
-          "linha_fim": null,
-          "trecho": null,
-          "link": "https://info.lexplore.com/en/support/guide-web-assessment",
+          "link": "https://info.lexplore.com/en/support/the-complete-guide-of-lexplores-results",
           "conferida": "conferidor"
         }
       ],
-      "valor": "Avaliação de leitura no navegador que usa a webcam do computador para acompanhar os olhos e o microfone para registrar a voz enquanto o aluno lê, e gera um perfil de leitura para escolas ou famílias.",
-      "obs": "Em comum: Usa webcam comum e voz no navegador para medir a leitura de textos curtos, com perguntas sobre o texto, para escolas e famílias. As páginas dizem que o resultado não diagnostica dislexia nem substitui a avaliação de especialista. Diferente: Compara o aluno com normas por idade e indica próximos passos e práticas; a versão para famílias custa €29, mostra inglês e sueco como opções e informa que os dados de olhar e voz são armazenados na UE/EEE."
+      "valor": "Serviço de avaliação de leitura que usa a webcam para acompanhar os olhos, com IA, e entrega um perfil de leitura e um plano de próximos passos para escolas e famílias.",
+      "obs": "Em comum: Acompanha pela webcam o olhar de quem lê, em voz alta e em silêncio; o guia de resultados descreve perguntas sobre o texto, tempo de fixação, frequência de regressões e visualizações dos movimentos dos olhos. Diferente: Atribui nível e pontuação de leitura por série, e a página informa que os dados são armazenados na União Europeia e no EEE; a equipe descreve processamento no próprio aparelho e não mostra pontuação de dislexia."
     },
     {
       "tipo": "item",
@@ -314,100 +2193,597 @@
           "conferida": "conferidor"
         }
       ],
-      "valor": "Projeto acadêmico brasileiro que acompanha com a câmera comum o olhar de crianças de 7 a 10 anos durante a leitura e descreve padrões de leitura para o professor, sem fazer diagnóstico.",
-      "obs": "Em comum: Interface em português, rastreamento do olhar com calibração e processamento das imagens no aparelho, medidas como fixações e regressões, relatórios em PDF e uso do conjunto de dados ETDD70. Diferente: A criança lê no celular como tarefa de casa e não vê os resultados, que vão para um painel do professor; a página não menciona análise de voz."
+      "valor": "Projeto acadêmico em português que acompanha pela câmera do celular, no navegador, o olhar de crianças de 7 a 10 anos durante a leitura e mostra os padrões de leitura ao professor.",
+      "obs": "Em comum: Rastreamento do olhar com câmera comum no navegador, processado no aparelho, com fixações e regressões, relatório em PDF, uso da base ETDD70 e aviso de que não faz diagnóstico. Diferente: Usa a câmera do celular, a criança não vê o resultado, o professor recebe um painel com comparação com a turma ou a ETDD70, e há um modelo de classificação; a página não menciona análise de voz."
     },
     {
       "tipo": "item",
       "id": "similares:projeto_parecido-3",
-      "rotulo": "DyutiPath",
+      "rotulo": "Akshar Mitra",
       "estado": {
         "estado": "verificado"
       },
       "evidencias": [
         {
           "tipo": "url",
-          "caminho": "https://www.producthunt.com/products/dyutipath",
+          "caminho": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12699383/",
           "linha": null,
           "linha_fim": null,
           "trecho": null,
-          "link": "https://www.producthunt.com/products/dyutipath",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12699383/",
           "conferida": "conferidor"
         }
       ],
-      "valor": "Ferramenta gratuita de triagem para crianças do ensino fundamental que usa minijogos, com webcam e voz, para apontar possíveis sinais de dislexia, disgrafia e outras diferenças do neurodesenvolvimento.",
-      "obs": "Em comum: Usa a webcam no navegador para detectar fixações e retornos do olhar na leitura, processa tudo no aparelho, gera resumos para imprimir e se apresenta como apoio que não substitui avaliação clínica. Diferente: É voltada a tablet, com cerca de 15 minutos de minijogos (pseudopalavras, nomeação rápida, escrita), usa voz em inglês e hindi e gera pontuações de triagem."
+      "valor": "Proposta de pesquisa para triagem de dislexia em crianças que combina olhar por webcam, leitura em voz alta, escrita à mão e questionário em um perfil de risco.",
+      "obs": "Em comum: Usa webcam e fala durante a leitura, mede fixações, regressões e tempo total, usa a base ETDD70 e se declara não diagnóstica. Diferente: Emite rótulo de disléxico ou típico e níveis de risco, inclui escrita e questionário, e a implementação é voltada ao inglês."
     },
     {
       "tipo": "item",
       "id": "similares:projeto_parecido-4",
-      "rotulo": "AKSHAR",
+      "rotulo": "Lexora",
       "estado": {
         "estado": "verificado"
       },
       "evidencias": [
         {
           "tipo": "url",
-          "caminho": "https://github.com/gezzStack/akshar",
+          "caminho": "https://github.com/khalilelemam/lexora",
           "linha": null,
           "linha_fim": null,
           "trecho": null,
-          "link": "https://github.com/gezzStack/akshar",
+          "link": "https://github.com/khalilelemam/lexora",
           "conferida": "conferidor"
         }
       ],
-      "valor": "Aplicativo web que ajuda pais a perceber possíveis sinais de dislexia em crianças por meio de um questionário de triagem e de um teste de leitura com rastreamento do olhar.",
-      "obs": "Em comum: Rastreamento do olhar pelo navegador (WebGazer.js) durante a leitura e relatório em PDF para levar adiante. Diferente: Voltado a pais de crianças de 5 a 12 anos, com textos e relatórios gerados por IA (Gemini); a página não menciona análise de voz."
+      "valor": "Plataforma de código aberto para triagem de dislexia com rastreamento do olhar calibrado, aprendizado de máquina e tarefas de leitura.",
+      "obs": "Em comum: Tem modo por webcam no navegador com calibração a cada sessão, referencia a base ETDD70 e se declara não diagnóstica. Diferente: Gera uma predição em um serviço de ML separado, pode salvar dados do olhar em nuvem e aceita rastreador Tobii; a página não menciona voz."
     },
     {
       "tipo": "item",
       "id": "similares:projeto_parecido-5",
-      "rotulo": "Aprendizagem Guiada",
+      "rotulo": "Neuro Vision",
       "estado": {
         "estado": "verificado"
       },
       "evidencias": [
         {
           "tipo": "url",
-          "caminho": "https://news.confap.org.br/projeto-utiliza-dispositivo-de-rastreamento-ocular-para-identificar-transtornos-de-aprendizagem/",
+          "caminho": "https://github.com/KVS2006/NEUROVISION",
           "linha": null,
           "linha_fim": null,
           "trecho": null,
-          "link": "https://news.confap.org.br/projeto-utiliza-dispositivo-de-rastreamento-ocular-para-identificar-transtornos-de-aprendizagem/",
+          "link": "https://github.com/KVS2006/NEUROVISION",
           "conferida": "conferidor"
         }
       ],
-      "valor": "Projeto do programa Centelha em Roraima que usa rastreamento ocular para identificar as palavras em que a pessoa tem dificuldade na leitura e aplica uma intervenção multissensorial.",
-      "obs": "Em comum: Acompanha o movimento dos olhos durante a leitura em português, no Brasil, com foco em dislexia e em estudantes. Diferente: Usa um equipamento de rastreamento ocular importado, ligado a um computador, e inclui terapia além da identificação das dificuldades."
+      "valor": "Protótipo experimental de triagem de dislexia que usa webcam (MediaPipe FaceMesh), extrai 12 características dos movimentos dos olhos e as passa a um modelo Random Forest.",
+      "obs": "Em comum: Rastreamento do olhar por webcam em aplicação web voltado a dificuldades de leitura, com menção a reconhecimento de fala e aviso de que não é diagnóstico clínico. Diferente: Produz um resultado de triagem por modelo e guarda dados em banco MySQL."
     }
   ],
-  "arquitetura": [],
-  "higiene": [],
+  "arquitetura": [
+    {
+      "tipo": "item",
+      "id": "composicao:linguagens",
+      "rotulo": "Linguagens e tamanho",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "Linguagem",
+            "Arquivos",
+            "Linhas"
+          ],
+          "linhas": [
+            [
+              "TypeScript",
+              195,
+              23498
+            ],
+            [
+              "JavaScript",
+              8,
+              18312
+            ],
+            [
+              "Markdown",
+              53,
+              6288
+            ],
+            [
+              "CSS",
+              13,
+              1734
+            ],
+            [
+              "HTML",
+              3,
+              1086
+            ],
+            [
+              "Python",
+              3,
+              708
+            ],
+            [
+              "JSON",
+              14,
+              222
+            ],
+            [
+              "YAML",
+              1,
+              43
+            ]
+          ]
+        }
+      },
+      "obs": "304 arquivos de texto e 52543 linhas no total, sem contar dependências instaladas, arquivos de trava e binários."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-1",
+      "rotulo": "App web (React)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/main.tsx",
+          "linha": 11,
+          "linha_fim": null,
+          "trecho": "createRoot(document.getElementById('root')!).render(",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/main.tsx#L11",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/app/flow.tsx",
+          "linha": 25,
+          "linha_fim": null,
+          "trecho": "export const STEP_ORDER: StepId[] = [",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L25",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "apps/web/src/main.tsx",
+          "apps/web/src/app/flow.tsx",
+          "apps/web/src/app/steps.tsx"
+        ]
+      },
+      "obs": "Conduz o fluxo da sessão: preparação, consentimento, checagem, calibração, leituras e resultado."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-2",
+      "rotulo": "Sessão de medida",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/engine.ts",
+          "linha": 304,
+          "linha_fim": null,
+          "trecho": "export async function startGaze(): Promise<Estimator> {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/engine.ts#L304",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/session/CalibrationFlow.tsx",
+          "linha": 419,
+          "linha_fim": null,
+          "trecho": "async function calibrate(",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/session/CalibrationFlow.tsx#L419",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "apps/web/src/features/session/engine.ts",
+          "apps/web/src/features/session/CalibrationFlow.tsx",
+          "apps/web/src/features/session/EnvironmentCheck.tsx"
+        ]
+      },
+      "obs": "Abre a câmera, escolhe os estimadores, faz a checagem do ambiente e a calibração."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-3",
+      "rotulo": "Pacote de olhar e análise",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/index.ts",
+          "linha": 10,
+          "linha_fim": null,
+          "trecho": "export * from './analysis/pipeline.ts'",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/index.ts#L10",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "linha": 58,
+          "linha_fim": null,
+          "trecho": "export class MediaPipeProvider extends ProviderBase implements AppGazeProvider {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/packages/gaze/src/browser/MediaPipeProvider.ts#L58",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "packages/gaze/src/index.ts",
+          "packages/gaze/src/browser/MediaPipeProvider.ts",
+          "packages/gaze-webgazer/src/WebGazerProvider.ts"
+        ]
+      },
+      "obs": "Estimadores de olhar no navegador e pipeline de análise das medidas de leitura."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-4",
+      "rotulo": "Resultado e relatório",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/scoring.ts",
+          "linha": 464,
+          "linha_fim": null,
+          "trecho": "export function scoreRecord(record: AssessmentRecord, options: ScoreOptions = {}): Scored {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/scoring.ts#L464",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/results/pdfReport.ts",
+          "linha": 212,
+          "linha_fim": null,
+          "trecho": "export async function downloadReportPdf(content: ReportContent, qrText: string, fileName: string): Promise<void> {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/results/pdfReport.ts#L212",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "apps/web/src/features/results/scoring.ts",
+          "apps/web/src/features/results/OperatorResult.tsx",
+          "apps/web/src/features/results/pdfReport.ts"
+        ]
+      },
+      "obs": "Aplica regras com valores de referência ao registro, mostra o desfecho e gera o PDF."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-5",
+      "rotulo": "Servidor API",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/api/src/app.ts",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "export const app = new Hono()",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/api/src/app.ts#L7",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "apps/api/src/server.ts",
+          "apps/api/src/app.ts"
+        ]
+      },
+      "obs": "Servidor Hono com a rota /api/health."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-6",
+      "rotulo": "Experimento ETDD70",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "research/notebooks/ablation_eval.py",
+          "linha": 1,
+          "linha_fim": null,
+          "trecho": "ETDD70 ablation, step 4: does the line-level gaze add to total reading time?",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/research/notebooks/ablation_eval.py#L1",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "research/ablation/extract.ts",
+          "research/notebooks/ablation_eval.py",
+          "research/notebooks/ablation_quality.py"
+        ]
+      },
+      "obs": "Scripts fora do app que degradam dados de olhar de laboratório e comparam modelos com tempo de leitura."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:diferenca_arquitetura-1",
+      "rotulo": "Diferença entre a arquitetura descrita e a encontrada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "The repository is a skeleton today",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L7",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/app/flow.tsx",
+          "linha": 25,
+          "linha_fim": null,
+          "trecho": "export const STEP_ORDER: StepId[] = [",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/app/flow.tsx#L25",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "descrito",
+            "encontrado"
+          ],
+          "linhas": [
+            [
+              "README: o repositório é um esqueleto e as telas de sessão e funcionalidades do produto vêm depois.",
+              "O código tem o fluxo com calibração, leitura em voz alta e silenciosa e tela de resultado."
+            ]
+          ]
+        }
+      },
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:diferenca_arquitetura-2",
+      "rotulo": "Diferença entre a arquitetura descrita e a encontrada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 66,
+          "linha_fim": null,
+          "trecho": "The web app talks to the server only through `/api`, on its own address.",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L66",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/lib/api.ts",
+          "linha": 12,
+          "linha_fim": null,
+          "trecho": "export function getHealth(): Promise<Health> {",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/lib/api.ts#L12",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "descrito",
+            "encontrado"
+          ],
+          "linhas": [
+            [
+              "README: o app web fala com o servidor por /api e a página deve mostrar o servidor como \"conectado\".",
+              "getHealth está definido em lib/api.ts, e não foi encontrado nenhum arquivo do app web que o importe."
+            ]
+          ]
+        }
+      },
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:diferenca_arquitetura-3",
+      "rotulo": "Diferença entre a arquitetura descrita e a encontrada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 38,
+          "linha_fim": null,
+          "trecho": "texts/             choosing and generating texts",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L38",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/features/texts/pick.ts",
+          "linha": 14,
+          "linha_fim": null,
+          "trecho": "import { READING_TEXTS, SCREEN_MARK, TEXT_TITLES",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/features/texts/pick.ts#L14",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "descrito",
+            "encontrado"
+          ],
+          "linhas": [
+            [
+              "README: features/texts/ escolhe e gera textos, e o servidor guarda a chave do LLM.",
+              "Os textos e perguntas são fixos em texts.ts; não foi encontrada chamada a modelo de linguagem."
+            ]
+          ]
+        }
+      },
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:diferenca_arquitetura-4",
+      "rotulo": "Diferença entre a arquitetura descrita e a encontrada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "docs/claims.md",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "It does not diagnose, screen for, or estimate the risk of dyslexia or any other condition.",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/docs/claims.md#L7",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "apps/web/src/i18n/claims.ts",
+          "linha": 31,
+          "linha_fim": null,
+          "trecho": "productKind: 'Triagem de dislexia · protótipo em validação',",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/apps/web/src/i18n/claims.ts#L31",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "descrito",
+            "encontrado"
+          ],
+          "linhas": [
+            [
+              "docs/claims.md: o produto descreve como a pessoa leu e não faz triagem nem estima risco de dislexia.",
+              "Os textos da interface apresentam o produto como \"Triagem de dislexia\", conforme a decisão 0007, marcada no código como proposta."
+            ]
+          ]
+        }
+      },
+      "sinal": true
+    }
+  ],
+  "higiene": [
+    {
+      "tipo": "item",
+      "id": "segredos:nenhum",
+      "rotulo": "Nenhum segredo encontrado pelos padrões da varredura",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:readme",
+      "rotulo": "README",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 1,
+          "linha_fim": null,
+          "trecho": "# Dyssolution",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L1",
+          "conferida": "script"
+        }
+      ],
+      "valor": "README.md, 75 linhas"
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:instrucoes",
+      "rotulo": "Instruções de execução no README",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 16,
+          "linha_fim": null,
+          "trecho": "npm install",
+          "link": "https://github.com/lucasrabay/dyssolution/blob/842d1746d402f7ea648bd390a3e9c42d6489ebec/README.md#L16",
+          "conferida": "script"
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:descricao",
+      "rotulo": "Descrição do projeto no formulário",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:video",
+      "rotulo": "Vídeo no formulário",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:demo",
+      "rotulo": "Link da demo no formulário",
+      "estado": {
+        "estado": "nao_informado"
+      },
+      "evidencias": []
+    }
+  ],
   "nao_verificado": [
     {
-      "rotulo": "Commit de corte",
-      "motivo": "repositório sem acesso: lucasrabay/dyssolution",
-      "causa": "etapa_falhou"
+      "rotulo": "Subida local",
+      "motivo": "o projeto não abre página web: npm error command sh -c node --watch --env-file-if-exists=.env src/server.ts",
+      "causa": "bloqueio_externo"
     },
     {
-      "rotulo": "Registro do GitHub",
-      "motivo": "repositório sem acesso: lucasrabay/dyssolution",
-      "causa": "etapa_falhou"
+      "rotulo": "Rastreamento do olhar com webcam e rosto reais",
+      "motivo": "O container não tem webcam nem pessoa diante da câmera; o fluxo completo foi percorrido com `?sim=1`.",
+      "causa": "bloqueio_externo"
     },
     {
-      "rotulo": "Leitura do código",
-      "motivo": "a etapa falhou",
-      "causa": "etapa_falhou"
-    },
-    {
-      "rotulo": "Promessas da equipe",
-      "motivo": "a etapa falhou",
-      "causa": "etapa_falhou"
-    },
-    {
-      "rotulo": "Teste de uso",
-      "motivo": "a etapa falhou",
-      "causa": "etapa_falhou"
+      "rotulo": "Medida da voz na leitura em voz alta com fala real",
+      "motivo": "O container não tem microfone nem pessoa lendo; os valores de voz da sessão testada são simulados.",
+      "causa": "bloqueio_externo"
     }
   ],
   "descartados": {
