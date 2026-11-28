@@ -1,0 +1,2514 @@
+{
+  "formato": 1,
+  "equipe": {
+    "id": "varda",
+    "nome": "Varda",
+    "numero": 20,
+    "track": "Segurança",
+    "repo": "https://github.com/h4vismat/varda",
+    "demo": "https://varda-aml.fly.dev",
+    "video": "https://youtu.be/uly91e6MUYg",
+    "resumo": "O agente que combate crimes financeiros"
+  },
+  "geracao": {
+    "horario": "2026-11-28T19:55:05.327Z",
+    "modo": "final",
+    "janela": {
+      "inicio": "2026-11-28T09:20:00-03:00",
+      "fim": "2026-11-28T16:05:59-03:00"
+    },
+    "commit": "ae15d5a00e69e9bd1b7195326e48849335420047",
+    "commit_em": "2026-11-28T18:46:30Z",
+    "etapas": {
+      "build": {
+        "titulo": "Build",
+        "coluna": "build",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 0
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "composicao": {
+        "titulo": "Composição do repositório",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 136
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "copia": {
+        "titulo": "Cópia entre equipes",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 146
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "corte": {
+        "titulo": "Commit de corte",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 1,
+          "preparo_ms": 0,
+          "execucao_ms": 3304
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "deploy": {
+        "titulo": "Deploy",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 1,
+          "preparo_ms": 0,
+          "execucao_ms": 3922
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "fachada": {
+        "titulo": "Sinais de fachada no código",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 135
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "github": {
+        "titulo": "Registro do GitHub",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 1,
+          "preparo_ms": 0,
+          "execucao_ms": 2574
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "leitor": {
+        "titulo": "Leitura do código",
+        "coluna": "leitor",
+        "situacao": "pronto",
+        "relogio": null,
+        "parou_em": null,
+        "erro": null
+      },
+      "leitor.conferido": {
+        "titulo": "Leitura do código: conferência",
+        "coluna": "conferidor",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 115
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "linha-do-tempo": {
+        "titulo": "Linha do tempo",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 98
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "promessas": {
+        "titulo": "Promessas da equipe",
+        "coluna": "leitor",
+        "situacao": "pronto",
+        "relogio": null,
+        "parou_em": null,
+        "erro": null
+      },
+      "promessas.conferido": {
+        "titulo": "Promessas da equipe: conferência",
+        "coluna": "conferidor",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 1,
+          "preparo_ms": 0,
+          "execucao_ms": 37
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "segredos": {
+        "titulo": "Segredos versionados",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 132
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "similares": {
+        "titulo": "Projetos parecidos",
+        "coluna": "leitor",
+        "situacao": "pronto",
+        "relogio": null,
+        "parou_em": null,
+        "erro": null
+      },
+      "similares.conferido": {
+        "titulo": "Projetos parecidos: conferência",
+        "coluna": "conferidor",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 1
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "submissao": {
+        "titulo": "Requisitos de submissão",
+        "coluna": "fatos",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 131
+        },
+        "parou_em": null,
+        "erro": null
+      },
+      "uso": {
+        "titulo": "Teste de uso",
+        "coluna": "uso",
+        "situacao": "pronto",
+        "relogio": null,
+        "parou_em": null,
+        "erro": null
+      },
+      "uso.conferido": {
+        "titulo": "Teste de uso: conferência",
+        "coluna": "conferidor",
+        "situacao": "pronto",
+        "relogio": {
+          "espera_ms": 0,
+          "preparo_ms": 0,
+          "execucao_ms": 1
+        },
+        "parou_em": null,
+        "erro": null
+      }
+    }
+  },
+  "resumo": {
+    "deploy": {
+      "estado": "verificado"
+    },
+    "build": {
+      "estado": "nao_testavel",
+      "motivo": "não executado nesta rodada: o deploy da equipe responde"
+    },
+    "fluxo": {
+      "estado": "verificado",
+      "alcance": {
+        "ate": 3,
+        "de": 5
+      }
+    },
+    "ia": {
+      "estado": "verificado"
+    }
+  },
+  "roteiro": [
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-1",
+      "n": 1,
+      "acao": "Abra https://varda-aml.fly.dev/",
+      "esperado": "O endereço leva a /login, com o título Varda e os botões \"Continuar com Google\" e \"Continuar com GitHub\". Não há campo de formulário nem outro link de entrada na tela.",
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-01.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-01.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-3",
+      "n": 3,
+      "acao": "Na tela de login, clique em Continuar com Google",
+      "esperado": "O navegador abre a página de login do Google (accounts.google.com), com retorno apontando para varda-aml.fly.dev. O login não foi concluído.",
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-03.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-03.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:roteiro-4",
+      "n": 4,
+      "acao": "Volte a https://varda-aml.fly.dev/login e clique em Continuar com GitHub",
+      "esperado": "O navegador abre a página de login do GitHub, com retorno apontando para varda-aml.fly.dev. O login não foi concluído.",
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-04.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-04.png",
+          "conferida": "conferidor"
+        }
+      ]
+    }
+  ],
+  "declaracoes": [
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 362,
+          "linha_fim": null,
+          "trecho": "DETECTORS = [",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L362",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 144,
+          "linha_fim": null,
+          "trecho": "def detect_circular(conn, movements):",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L144",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 285,
+          "linha_fim": null,
+          "trecho": "def detect_scatter_gather(conn, movements):",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L285",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 380,
+          "linha_fim": null,
+          "trecho": "for name, fn in DETECTORS:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L380",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P1",
+      "obs": "detect.py registra detectores para as sete tipologias listadas, com regras e limiares fixos sobre as movimentações.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "detectores determinísticos varrem as transações e sinalizam as tipologias clássicas de lavagem (fan-in,\n     fan-out, fluxo circular, repasse rápido, cadeia multi-hop, scatter-gather, transferência própria)",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 15,
+        "linha_fim": 16,
+        "trecho": "detectores determinísticos varrem as transações e sinalizam as tipologias clássicas de lavagem (fan-in,\n     fan-out, fluxo circular, repasse rápido, cadeia multi-hop, scatter-gather, transferência própria)",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 82,
+          "linha_fim": null,
+          "trecho": "severity=SEVERITY_BY_PATTERN[pattern],",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L82",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 86,
+          "linha_fim": null,
+          "trecho": "score=score,",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L86",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 39,
+          "linha_fim": null,
+          "trecho": "SEVERITY_BY_PATTERN = {",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L39",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P2",
+      "obs": "Cada alerta é gravado com score calculado por fórmula própria do detector e severidade definida por tabela fixa por padrão.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "cada alerta com\n     score e severidade",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 16,
+        "linha_fim": 17,
+        "trecho": "cada alerta com\n     score e severidade",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "const TABS = ['Rede', 'Evidências', 'Envolvidos', 'Linha do tempo', 'Avaliações', 'Notas'] as const",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L23",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 156,
+          "linha_fim": null,
+          "trecho": "if (pattern === 'fan_in' || pattern === 'fan_out') {",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L156",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 434,
+          "linha_fim": null,
+          "trecho": "<ForceGraph2D",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L434",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 392,
+          "linha_fim": null,
+          "trecho": "@app.post(\"/api/alerts/{alert_id}/notes\", status_code=201)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L392",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P3",
+      "obs": "A tela do caso tem abas de rede, evidências, linha do tempo e notas; o layout do grafo muda conforme o padrão (radial, anel, camadas).",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "cada alerta vira um caso com grafo de rede desenhado pelo padrão, evidências, linha do tempo e notas",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 18,
+        "linha_fim": null,
+        "trecho": "cada alerta vira um caso com grafo de rede desenhado pelo padrão, evidências, linha do tempo e notas",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 43,
+          "linha_fim": null,
+          "trecho": "resp = client.chat.completions.create(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L43",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 64,
+          "linha_fim": null,
+          "trecho": "result = tools.dispatch(conn, name, args)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L64",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/components/ChatSidebar.tsx",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "function EvidenceCard({ ev }: { ev: ChatEvent }) {",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/components/ChatSidebar.tsx#L23",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P4",
+      "obs": "O agente chama gpt-4o-mini com ferramentas que consultam o SQLite, e a barra lateral mostra cada chamada como cartão de evidência.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Um agente investigador (LLM com ferramentas) consulta o dataset ao vivo, registra cada consulta como cartão de evidência",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 18,
+        "linha_fim": null,
+        "trecho": "Um agente investigador (LLM com ferramentas) consulta o dataset ao vivo, registra cada consulta como cartão de evidência",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 309,
+          "linha_fim": null,
+          "trecho": "{ alertId: id, sar: true },",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L309",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 37,
+          "linha_fim": null,
+          "trecho": "system += \"\\n\\n\" + SAR_INSTRUCTIONS",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L37",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/prompts.py",
+          "linha": 30,
+          "linha_fim": null,
+          "trecho": "SAR_INSTRUCTIONS = \"\"\"Write a SAR-style narrative report in markdown about the alert under",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/prompts.py#L30",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P5",
+      "obs": "O botão de relatório SAR chama o agente com sar=true, que acrescenta ao prompt as instruções de estrutura do relatório.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "gera o relatório SAR pronto para revisão",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 18,
+        "linha_fim": null,
+        "trecho": "gera o relatório SAR pronto para revisão",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 47,
+          "linha_fim": null,
+          "trecho": "2. HYPOTHESES: call propose_hypothesis for 2-4 competing explanations — mix",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L47",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 147,
+          "linha_fim": null,
+          "trecho": "hyp_id = appdb.add_hypothesis(app_conn, inv_id, statement)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L147",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 154,
+          "linha_fim": null,
+          "trecho": "elif not appdb.update_hypothesis(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L154",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 175,
+          "linha_fim": null,
+          "trecho": "report_id = appdb.add_report(app_conn, inv_id, report_md)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L175",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P6",
+      "obs": "O executor de investigações tem ferramentas para propor e atualizar hipóteses (supported/refuted/inconclusive) e finalizar com veredito e relatório em markdown.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "the agent proposes\nhypotheses about accounts and money movements (mule accounts, smurfing, layering\nchains, plus benign lookalikes like payroll/retail), tests them against the data,\nmarks each supported or refuted, and finishes with a verdict and a markdown report.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 19,
+        "linha_fim": 22,
+        "trecho": "the agent proposes\nhypotheses about accounts and money movements (mule accounts, smurfing, layering\nchains, plus benign lookalikes like payroll/retail), tests them against the data,\nmarks each supported or refuted, and finishes with a verdict and a markdown report.",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L19-L22",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 496,
+          "linha_fim": null,
+          "trecho": "sched_id = appdb.create_schedule(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L496",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/scheduler.py",
+          "linha": 52,
+          "linha_fim": null,
+          "trecho": "inv_id = mentions.start_scheduled_run(sched)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/scheduler.py#L52",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 50,
+          "linha_fim": null,
+          "trecho": "scheduler.ensure_running()",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L50",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P7",
+      "obs": "Agendamentos são criados a partir de menções com intervalo, e uma thread no processo da API dispara os que venceram.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "investigações recorrentes por agendamento",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 19,
+        "linha_fim": null,
+        "trecho": "investigações recorrentes por agendamento",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "parcial",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 72,
+          "linha_fim": null,
+          "trecho": "f\"{SLACK_API}/chat.postMessage\",",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L72",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 138,
+          "linha_fim": null,
+          "trecho": "f\"{RESEND_API}/emails\",",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L138",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 178,
+          "linha_fim": null,
+          "trecho": "result = {\"ok\": False, \"error\": f\"canal desconhecido: {channel}\"}",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L178",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/lib/format.ts",
+          "linha": 88,
+          "linha_fim": null,
+          "trecho": "teams: 'Teams',",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/lib/format.ts#L88",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P8",
+      "obs": "Um canal fora de slack, resend e simulated retorna \"canal desconhecido\".",
+      "existe": "Envio para Slack (chat.postMessage) e e-mail (API Resend), além de um canal simulado.",
+      "falta": "Não há envio para Teams: o nome aparece em restrições do banco e em rótulos da interface, e a função de entrega trata apenas slack, resend e simulated.",
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "notificações em Slack/Teams/e-mail",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 19,
+        "linha_fim": null,
+        "trecho": "notificações em Slack/Teams/e-mail",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 602,
+          "linha_fim": null,
+          "trecho": "@app.post(\"/api/datasets/import\", status_code=201)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L602",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 622,
+          "linha_fim": null,
+          "trecho": "@app.post(\"/api/datasets/import-sql\", status_code=201)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L622",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/datasets.py",
+          "linha": 379,
+          "linha_fim": null,
+          "trecho": "cur.execute(sql)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/datasets.py#L379",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/datasets.py",
+          "linha": 267,
+          "linha_fim": null,
+          "trecho": "detect_run(db_path)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/datasets.py#L267",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P9",
+      "obs": "Há rotas de importação por CSV e por consulta SQL (Postgres, MySQL/MariaDB, SQLite), que constroem a base e rodam os detectores.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "importação de datasets (CSV/SQL)",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 19,
+        "linha_fim": null,
+        "trecho": "importação de datasets (CSV/SQL)",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/evaluate.py",
+          "linha": 62,
+          "linha_fim": null,
+          "trecho": "s = jaccard(a[\"movements\"], c[\"movements\"])",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/evaluate.py#L62",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/evaluate.py",
+          "linha": 117,
+          "linha_fim": null,
+          "trecho": "pattern_report[pat] = {\"precision\": round(p, 3), \"recall\": round(r, 3), **m}",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/evaluate.py#L117",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 403,
+          "linha_fim": null,
+          "trecho": "@app.get(\"/api/eval\")",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L403",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P10",
+      "obs": "evaluate.py compara alertas com os casos rotulados em datasets/evaluation/ por sobreposição de movimentações e calcula precisão e recall por padrão.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "avaliação de precisão/recall dos detectores contra casos conhecidos",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 19,
+        "linha_fim": null,
+        "trecho": "avaliação de precisão/recall dos detectores contra casos conhecidos",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/db.py",
+          "linha": 243,
+          "linha_fim": null,
+          "trecho": "sql += \" ORDER BY a.score DESC\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/db.py#L243",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 329,
+          "linha_fim": null,
+          "trecho": "return db.alert_queue(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L329",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P11",
+      "obs": "A fila de alertas é ordenada por score em ordem decrescente.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "o Varda entrega uma fila priorizada de casos",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 23,
+        "linha_fim": null,
+        "trecho": "o Varda entrega uma fila priorizada de casos",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 184,
+          "linha_fim": null,
+          "trecho": "f\"ciclo de {len(cycle)} saltos retornando à origem, \"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L184",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 404,
+          "linha_fim": null,
+          "trecho": "{alert.summary}",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L404",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/prompts.py",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "- When you reach a verdict on an alert, call insert_assessment ONCE with",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/prompts.py#L23",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P12",
+      "obs": "O resumo de cada alerta é uma frase montada por modelo de texto nos detectores; a justificativa escrita pelo LLM é gerada quando o agente é acionado.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "o motivo técnico explicado em linguagem natural",
+      "fonte": {
+        "tipo": "formulario",
+        "caminho": "descricao.md",
+        "linha": 23,
+        "linha_fim": null,
+        "trecho": "o motivo técnico explicado em linguagem natural",
+        "link": null,
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 540,
+          "linha_fim": null,
+          "trecho": "inv_id = start_investigation(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L540",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/socket_mode.py",
+          "linha": 65,
+          "linha_fim": null,
+          "trecho": "notify.slack_post_message(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/socket_mode.py#L65",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 368,
+          "linha_fim": null,
+          "trecho": "on_complete=lambda i: _auto_deliver(i, source, target))",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L368",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 300,
+          "linha_fim": null,
+          "trecho": "notify.deliver_report(conn, report, \"slack\",",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L300",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P13",
+      "obs": "A menção cria a investigação em segundo plano, a resposta de confirmação (texto montado no código) é postada no canal e o relatório é entregue ao concluir.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Mentioning `@Varda investigue a conta a_…` on Slack creates an\ninvestigation, acknowledges immediately, and posts the report back to the\noriginating channel when it completes (`auto_deliver`).",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 118,
+        "linha_fim": 120,
+        "trecho": "Mentioning `@Varda investigue a conta a_…` on Slack creates an\ninvestigation, acknowledges immediately, and posts the report back to the\noriginating channel when it completes (`auto_deliver`).",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L118-L120",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 60,
+          "linha_fim": null,
+          "trecho": "PARSE_MODEL = \"gpt-4o-mini\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L60",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 173,
+          "linha_fim": null,
+          "trecho": "response_format={\"type\": \"json_object\"},",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L173",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 250,
+          "linha_fim": null,
+          "trecho": "p = _parse_request_regex(text)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L250",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P14",
+      "obs": "O texto da menção vai para gpt-4o-mini com response_format json_object; um parser por regex é usado se a chamada não retornar resultado.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "Mention text is parsed by the LLM (`gpt-4o-mini`, structured JSON output)",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 68,
+        "linha_fim": null,
+        "trecho": "Mention text is parsed by the LLM (`gpt-4o-mini`, structured JSON output)",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L68",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": {
+        "estado": "nao_testavel",
+        "motivo": "Os botões de Google e GitHub abrem as páginas de login dos provedores; sem conta de terceiro, o login e o cookie de sessão não foram verificados."
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/auth.py",
+          "linha": 30,
+          "linha_fim": null,
+          "trecho": "COOKIE_NAME = \"varda_session\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/auth.py#L30",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/auth.py",
+          "linha": 181,
+          "linha_fim": null,
+          "trecho": "httponly=True, samesite=\"lax\",",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/auth.py#L181",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/appdb.py",
+          "linha": 615,
+          "linha_fim": null,
+          "trecho": "SESSION_TTL_DAYS = 30",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/appdb.py#L615",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 166,
+          "linha_fim": null,
+          "trecho": "@app.get(\"/api/auth/{provider}/callback\")",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L166",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P15",
+      "obs": "Há fluxos OAuth para Google e GitHub e cookie varda_session httponly com validade de 30 dias.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "The console supports OAuth sign-in — **Google** and **GitHub** — with a session\ncookie (`varda_session`, 30 days, httponly).",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 37,
+        "linha_fim": 38,
+        "trecho": "The console supports OAuth sign-in — **Google** and **GitHub** — with a session\ncookie (`varda_session`, 30 days, httponly).",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L37-L38",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/datasets.py",
+          "linha": 567,
+          "linha_fim": null,
+          "trecho": "\"SELECT * FROM datasets WHERE user_id IS NULL OR user_id=? \"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/datasets.py#L567",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 494,
+          "linha_fim": null,
+          "trecho": "return appdb.list_investigations(conn, status=status, user_id=_uid(request))",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L494",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 559,
+          "linha_fim": null,
+          "trecho": "return appdb.list_schedules(conn, user_id=_uid(request))",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L559",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 720,
+          "linha_fim": null,
+          "trecho": "def deliveries(limit: int = 50):",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L720",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P16",
+      "obs": "Datasets, investigações e agendamentos são filtrados por user_id; linhas sem dono são compartilhadas, e a rota /api/deliveries não filtra por usuário.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "each signed-in user gets an isolated\nworkspace: their own datasets (`datasets.user_id`), investigations and\nschedules.",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 49,
+        "linha_fim": 51,
+        "trecho": "each signed-in user gets an isolated\nworkspace: their own datasets (`datasets.user_id`), investigations and\nschedules.",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L49-L51",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "RESEND_API = \"https://api.resend.com\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L23",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 137,
+          "linha_fim": null,
+          "trecho": "resp = requests.post(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L137",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P17",
+      "obs": "O envio de e-mail é um POST para https://api.resend.com/emails.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "reports sent via the Resend e-mail API",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 111,
+        "linha_fim": null,
+        "trecho": "reports sent via the Resend e-mail API",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L111",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/ingest.py",
+          "linha": 113,
+          "linha_fim": null,
+          "trecho": "conn = sqlite3.connect(db_path)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/ingest.py#L113",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/ingest.py",
+          "linha": 118,
+          "linha_fim": null,
+          "trecho": "n = load_csv(conn, table, dataset_dir / filename)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/ingest.py#L118",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P18",
+      "obs": "ingest.py carrega parties.csv, accounts.csv e movements.csv de datasets/data/ em data/varda.db.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "It loads the bundled parties, accounts, and money movements into SQLite",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 3,
+        "linha_fim": null,
+        "trecho": "It loads the bundled parties, accounts, and money movements into SQLite",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L3",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "run_demo.sh",
+          "linha": 45,
+          "linha_fim": null,
+          "trecho": "(cd app && \"$ROOT/$PY\" -m uvicorn api:app --port 8000) & PIDS+=($!)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/run_demo.sh#L45",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "run_demo.sh",
+          "linha": 46,
+          "linha_fim": null,
+          "trecho": "(cd frontend && npm run dev) & PIDS+=($!)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/run_demo.sh#L46",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "run_demo.sh",
+          "linha": 55,
+          "linha_fim": null,
+          "trecho": "\"$ROOT/.venv/bin/streamlit\" run \"$ENTRY\" --server.headless true \"$@\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/run_demo.sh#L55",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P19",
+      "obs": "Com --react, o script inicia uvicorn na porta 8000 e o vite dev, e depois o Streamlit.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "also start the FastAPI backend on :8000 and the React console (vite dev) on :5173 alongside Streamlit",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 207,
+        "linha_fim": null,
+        "trecho": "also start the FastAPI backend on :8000 and the React console (vite dev) on :5173 alongside Streamlit",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L207",
+        "conferida": "conferidor"
+      },
+      "classe": "tecnologia"
+    },
+    {
+      "estado": "confirmada",
+      "no_uso": null,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "run_demo.sh",
+          "linha": 29,
+          "linha_fim": null,
+          "trecho": "\"$PY\" -m app.triage || echo \"warn: triage skipped (module not present or failed)\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/run_demo.sh#L29",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/triage.py",
+          "linha": 36,
+          "linha_fim": null,
+          "trecho": "for ev in run_agent([{\"role\": \"user\", \"content\": prompt}],",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/triage.py#L36",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/tools.py",
+          "linha": 244,
+          "linha_fim": null,
+          "trecho": "db.insert_assessment(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/tools.py#L244",
+          "conferida": "conferidor"
+        }
+      ],
+      "tipo": "declaracao",
+      "id": "P20",
+      "obs": "Com --triage, o script roda app.triage, que aciona o agente por alerta sem avaliação; o veredito é gravado pela ferramenta insert_assessment.",
+      "existe": null,
+      "falta": null,
+      "o_que_faz": null,
+      "onde_procurou": [],
+      "citacao": "run the LLM batch triage over the alert queue first (needs `OPENAI_API_KEY`; verdicts persist in the database)",
+      "fonte": {
+        "tipo": "arquivo",
+        "caminho": "README.md",
+        "linha": 206,
+        "linha_fim": null,
+        "trecho": "run the LLM batch triage over the alert queue first (needs `OPENAI_API_KEY`; verdicts persist in the database)",
+        "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L206",
+        "conferida": "conferidor"
+      },
+      "classe": "funcionalidade"
+    }
+  ],
+  "nao_declarado": [],
+  "uso": [
+    {
+      "tipo": "item",
+      "id": "deploy:responde",
+      "rotulo": "Deploy responde",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://varda-aml.fly.dev/",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://varda-aml.fly.dev/",
+          "conferida": "script"
+        },
+        {
+          "tipo": "captura",
+          "caminho": "capturas/deploy/inicial.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/deploy/inicial.png",
+          "conferida": "script"
+        }
+      ],
+      "valor": "HTTP 200 em 300 ms"
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-1",
+      "n": 1,
+      "acao": "Abra https://varda-aml.fly.dev/",
+      "observado": "O endereço leva a /login, com o título Varda e os botões \"Continuar com Google\" e \"Continuar com GitHub\". Não há campo de formulário nem outro link de entrada na tela.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-01.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-01.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-2",
+      "n": 2,
+      "acao": "Abra /investigations e inicie uma investigação",
+      "observado": "Sem sessão, o endereço /investigations leva à tela /login.",
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "A tela exige login por Google ou GitHub, e o teste não dispõe de conta de terceiro."
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-02.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-02.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-3",
+      "n": 3,
+      "acao": "Na tela de login, clique em Continuar com Google",
+      "observado": "O navegador abre a página de login do Google (accounts.google.com), com retorno apontando para varda-aml.fly.dev. O login não foi concluído.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-03.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-03.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-4",
+      "n": 4,
+      "acao": "Volte a https://varda-aml.fly.dev/login e clique em Continuar com GitHub",
+      "observado": "O navegador abre a página de login do GitHub, com retorno apontando para varda-aml.fly.dev. O login não foi concluído.",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-04.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-04.png",
+          "conferida": "conferidor"
+        }
+      ]
+    },
+    {
+      "tipo": "passo",
+      "id": "uso:passo-5",
+      "n": 5,
+      "acao": "Abra /investigations/<id> e leia as hipóteses, a linha do tempo de passos e o relatório",
+      "observado": null,
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "Depende de login por Google ou GitHub, e o teste não dispõe de conta de terceiro."
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "uso:entrada_inesperada-1",
+      "rotulo": "Entrada inesperada: Retorno do login Google aberto direto com code=invalido e state=invalido (/api/auth/google/callback)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/inesperada-01.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/inesperada-01.png",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "O produto volta para /login?error=invalid_state e mostra o texto \"invalid_state\" abaixo dos botões de login."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:entrada_inesperada-2",
+      "rotulo": "Entrada inesperada: Endereço de investigação inexistente, sem sessão: /investigations/id-que-nao-existe-123",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/inesperada-02.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/inesperada-02.png",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "O produto leva à tela /login."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:entrada_inesperada-3",
+      "rotulo": "Entrada inesperada: Texto longo sem espaços no parâmetro error de /login",
+      "estado": {
+        "estado": "falhou",
+        "erro": "A tela mostra o texto do parâmetro por inteiro, sem quebra de linha, e a largura da página passa a 2746 px numa janela de 1280 px. Os botões de login continuam na tela."
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/inesperada-03.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/inesperada-03.png",
+          "conferida": "conferidor"
+        }
+      ],
+      "obs": "A tela mostra o texto do parâmetro por inteiro, sem quebra de linha, e a largura da página passa a 2746 px numa janela de 1280 px. Os botões de login continuam na tela."
+    },
+    {
+      "tipo": "item",
+      "id": "uso:bloqueio-1",
+      "rotulo": "Login por Google ou GitHub",
+      "estado": {
+        "estado": "nao_testavel",
+        "motivo": "O console no endereço testado pede login por um desses provedores, e a descrição enviada não traz credenciais de teste. Investigações, alertas e as demais telas internas não foram testadas."
+      },
+      "evidencias": [
+        {
+          "tipo": "captura",
+          "caminho": "capturas/uso/passo-01.png",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "capturas/uso/passo-01.png",
+          "conferida": "conferidor"
+        }
+      ]
+    }
+  ],
+  "ia": [
+    {
+      "tipo": "item",
+      "id": "composicao:bibliotecas",
+      "rotulo": "Bibliotecas de IA nas dependências",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": {
+        "lista": [
+          "openai (OpenAI), em requirements.txt"
+        ]
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "requirements.txt",
+          "linha": 2,
+          "linha_fim": null,
+          "trecho": "openai==3.60.0",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/requirements.txt#L2",
+          "conferida": "script"
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "id": "composicao:chamadas",
+      "rotulo": "Pontos do código que citam provedores de IA",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "Provedor",
+            "Caminho",
+            "Linha"
+          ],
+          "linhas": [
+            [
+              "OpenAI",
+              "app/integrations/mentions.py",
+              166
+            ],
+            [
+              "OpenAI",
+              "app/llm/agent.py",
+              9
+            ],
+            [
+              "OpenAI",
+              "app/llm/investigate.py",
+              14
+            ]
+          ]
+        }
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 166,
+          "linha_fim": null,
+          "trecho": "        from openai import OpenAI",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L166",
+          "conferida": "script"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 9,
+          "linha_fim": null,
+          "trecho": "from openai import OpenAI",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L9",
+          "conferida": "script"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 14,
+          "linha_fim": null,
+          "trecho": "from openai import OpenAI",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L14",
+          "conferida": "script"
+        }
+      ],
+      "obs": null
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:chamada_ia-1",
+      "rotulo": "Chamada a OpenAI",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 43,
+          "linha_fim": null,
+          "trecho": "resp = client.chat.completions.create(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L43",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 14,
+          "linha_fim": null,
+          "trecho": "MODEL = \"gpt-4o-mini\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L14",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "gpt-4o-mini",
+      "obs": "Agente com ferramentas usado no chat de investigação, na geração do relatório SAR e na triagem em lote."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:chamada_ia-2",
+      "rotulo": "Chamada a OpenAI",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 238,
+          "linha_fim": null,
+          "trecho": "resp = client.chat.completions.create(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L238",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 24,
+          "linha_fim": null,
+          "trecho": "MODEL = \"gpt-4o-mini\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L24",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "gpt-4o-mini",
+      "obs": "Investigação persistente: propõe e testa hipóteses com ferramentas e finaliza com veredito e relatório."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:chamada_ia-3",
+      "rotulo": "Chamada a OpenAI",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 167,
+          "linha_fim": null,
+          "trecho": "resp = OpenAI(api_key=api_key, timeout=15, max_retries=0).chat.completions.create(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L167",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 60,
+          "linha_fim": null,
+          "trecho": "PARSE_MODEL = \"gpt-4o-mini\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L60",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "gpt-4o-mini",
+      "obs": "Extrai de uma menção os ids, o intervalo, o canal, o e-mail e o pedido de cancelamento em JSON."
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "tipo": "item",
+      "id": "github:criado",
+      "rotulo": "Repositório criado",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": "28/11 08:33",
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/h4vismat/varda",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/h4vismat/varda",
+          "conferida": "script"
+        }
+      ],
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "linha-do-tempo:antes",
+      "rotulo": "Commits antes do início da janela",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/h4vismat/varda/commit/2571afd43a13c246a82c474e2158bffabfe550c0",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/h4vismat/varda/commit/2571afd43a13c246a82c474e2158bffabfe550c0",
+          "conferida": "script"
+        }
+      ],
+      "valor": "2 de 96 commits, o mais antigo em 28/11 08:34",
+      "obs": null,
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "linha-do-tempo:depois",
+      "rotulo": "Commits depois do fim da janela",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/h4vismat/varda/commit/9b783f2564ade9f19e4899ceafd8a2e02b169239",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/h4vismat/varda/commit/9b783f2564ade9f19e4899ceafd8a2e02b169239",
+          "conferida": "script"
+        }
+      ],
+      "valor": "5 de 96 commits, o mais recente em 28/11 16:31",
+      "obs": null,
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "linha-do-tempo:depois-do-corte",
+      "rotulo": "Commits depois do commit analisado",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/h4vismat/varda/commit/9b783f2564ade9f19e4899ceafd8a2e02b169239",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/h4vismat/varda/commit/9b783f2564ade9f19e4899ceafd8a2e02b169239",
+          "conferida": "script"
+        }
+      ],
+      "valor": "5 commits, o mais recente em 28/11 16:31",
+      "obs": "não entram na análise do código",
+      "sinal": true
+    },
+    {
+      "tipo": "item",
+      "id": "linha-do-tempo:maior",
+      "rotulo": "Commit muito grande",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/h4vismat/varda/commit/7b489de4b1f430d05bd437fb6dd6503f1e0fbf8e",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/h4vismat/varda/commit/7b489de4b1f430d05bd437fb6dd6503f1e0fbf8e",
+          "conferida": "script"
+        }
+      ],
+      "valor": "7b489de, 21141 linhas adicionadas em 7 arquivos, de 39460 no histórico",
+      "obs": "21141 linhas fora de arquivos de trava e gerados",
+      "sinal": true
+    }
+  ],
+  "origem": [
+    {
+      "tipo": "item",
+      "id": "copia:arquivos-iguais",
+      "rotulo": "Nenhum arquivo igual ao de outra equipe nesta rodada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [],
+      "obs": "2 equipes comparadas; só conteúdo idêntico depois de normalizar espaços"
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:marca-readme-padra-o-do-modelo-do-vite",
+      "rotulo": "Marca de projeto gerado ou modelo pronto: README padrão do modelo do Vite",
+      "estado": {
+        "estado": "verificado"
+      },
+      "valor": "frontend/README.md, linha 1",
+      "sinal": true,
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/README.md",
+          "linha": 1,
+          "linha_fim": null,
+          "trecho": "# React + TypeScript + Vite",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/README.md#L1",
+          "conferida": "script"
+        }
+      ]
+    }
+  ],
+  "parecidos": [
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-1",
+      "rotulo": "Hound (hound-aml)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/manav-Mnv/hound-aml",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/manav-Mnv/hound-aml",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "Sistema de investigação de lavagem de dinheiro sobre FalkorDB: regras em Cypher sinalizam padrões, um agente com 17 ferramentas investiga os casos, outro redige a narrativa SAR e um analista humano aprova ou altera.",
+      "obs": "Em comum: Regras de detecção, agente LLM que consulta os dados e grava cada chamada de ferramenta como evidência, casos com grafo em interface React, narrativa SAR para revisão e backend FastAPI. Diferente: Roda sobre dados sintéticos e inclui memória de casos anteriores e um grafo compartilhado entre bancos; o README não descreve agendador geral de investigações nem notificações."
+    },
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-2",
+      "rotulo": "Flagright AI Forensics for Monitoring",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://www.flagright.com/ai-forensics-for-monitoring",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://www.flagright.com/ai-forensics-for-monitoring",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "Produto comercial com agentes de IA que investigam alertas de monitoramento de transações conforme os procedimentos da instituição e produzem decisões auditáveis.",
+      "obs": "Em comum: Voltado a instituições de pagamento, bancos digitais e outras instituições financeiras; o agente investiga alertas, rastreia fundos entre contas em múltiplos saltos, gera narrativa SAR para revisão humana e mantém linha do tempo auditável. Diferente: As investigações seguem procedimentos enviados pela instituição e combinam também dados de screening, web e fontes abertas."
+    },
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-3",
+      "rotulo": "FINDETECT (aml-compliance-system)",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/aml-compliance-system/aml-compliance-system",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/aml-compliance-system/aml-compliance-system",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "Sistema AML com um pipeline que pontua cada conta por dia e um ambiente web local onde analistas trabalham os casos resultantes.",
+      "obs": "Em comum: Fila de casos, grafo de transações com ciclos e caminhos do dinheiro, assistente com ferramentas de consulta de evidências, rascunho de SAR com aprovação humana, notas e linha do tempo de auditoria. Diferente: A pontuação combina XGBoost, autoencoder e um modelo de regras, e o assistente usa um modelo local via Ollama; o README não descreve agendamento nem notificações."
+    },
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-4",
+      "rotulo": "MuleTrace",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/PrasadFakke/MuleTrace",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/PrasadFakke/MuleTrace",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "Plataforma AML para identificar contas-mula e redes de lavagem em dados de bancos de varejo.",
+      "obs": "Em comum: Detectores de fan-in/fan-out, repasse e fluxos de ida e volta, pontuação de risco com faixas de severidade, visualização em grafo, assistente de IA, PDF de SAR e importação de CSV. Diferente: Parte de contas pontuadas, criado para um desafio do RBI Innovation Hub; o assistente é descrito como respondendo perguntas sobre dados, regras e casos, e o README não descreve agendamento nem notificações."
+    },
+    {
+      "tipo": "item",
+      "id": "similares:projeto_parecido-5",
+      "rotulo": "Pipeline AML de balamuruganvignesh",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "url",
+          "caminho": "https://github.com/balamuruganvignesh/fraud-aml-detection",
+          "linha": null,
+          "linha_fim": null,
+          "trecho": null,
+          "link": "https://github.com/balamuruganvignesh/fraud-aml-detection",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": "Pipeline em Python e SQL que detecta lavagem de dinheiro com regras SQL e análise de grafo e usa o Gemini para a triagem dos casos.",
+      "obs": "Em comum: Detectores de ciclos, cadeias de camadas, fan-in, scatter-gather e repasse rápido, casos com pontuação e grafo, parecer de LLM com recomendação de SAR e medição de precisão e recall sobre anéis plantados. Diferente: Não há aplicação interativa: as saídas são um relatório HTML estático, arquivos JSON e um banco SQLite."
+    }
+  ],
+  "arquitetura": [
+    {
+      "tipo": "item",
+      "id": "composicao:linguagens",
+      "rotulo": "Linguagens e tamanho",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "Linguagem",
+            "Arquivos",
+            "Linhas"
+          ],
+          "linhas": [
+            [
+              "Python",
+              29,
+              6626
+            ],
+            [
+              "TypeScript",
+              23,
+              4803
+            ],
+            [
+              "Markdown",
+              2,
+              248
+            ],
+            [
+              "CSS",
+              1,
+              103
+            ],
+            [
+              "JSON",
+              5,
+              102
+            ],
+            [
+              "Shell",
+              1,
+              62
+            ],
+            [
+              "YAML",
+              1,
+              50
+            ],
+            [
+              "TOML",
+              1,
+              24
+            ],
+            [
+              "HTML",
+              1,
+              20
+            ]
+          ]
+        }
+      },
+      "obs": "77 arquivos de texto e 13397 linhas no total, sem contar dependências instaladas, arquivos de trava e binários."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-1",
+      "rotulo": "Ingestão, detecção e avaliação",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/ingest.py",
+          "linha": 108,
+          "linha_fim": null,
+          "trecho": "def ingest(db_path: Path = DB_PATH, dataset_dir: Path = DATASET_DIR) -> None:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/ingest.py#L108",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 374,
+          "linha_fim": null,
+          "trecho": "def run(db_path=None) -> None:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L374",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/evaluate.py",
+          "linha": 44,
+          "linha_fim": null,
+          "trecho": "def evaluate() -> dict:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/evaluate.py#L44",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/ingest.py",
+          "app/detect.py",
+          "app/evaluate.py"
+        ]
+      },
+      "obs": "Carrega os CSVs em SQLite, gera alertas com detectores por regras e compara com casos rotulados."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-2",
+      "rotulo": "API FastAPI",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/api.py",
+          "linha": 56,
+          "linha_fim": null,
+          "trecho": "app = FastAPI(title=\"Varda API\", lifespan=lifespan)",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/api.py#L56",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/api.py",
+          "app/auth.py"
+        ]
+      },
+      "obs": "Expõe alertas, chat, investigações, agendamentos, datasets, autenticação e integrações, e serve o console compilado."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-3",
+      "rotulo": "Agentes LLM",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/agent.py",
+          "linha": 20,
+          "linha_fim": null,
+          "trecho": "def run(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/agent.py#L20",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/investigate.py",
+          "linha": 203,
+          "linha_fim": null,
+          "trecho": "def run_investigation(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/investigate.py#L203",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/llm/tools.py",
+          "linha": 145,
+          "linha_fim": null,
+          "trecho": "def dispatch(conn: sqlite3.Connection, name: str, args: dict) -> str:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/llm/tools.py#L145",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/llm/agent.py",
+          "app/llm/investigate.py",
+          "app/llm/tools.py",
+          "app/llm/prompts.py"
+        ]
+      },
+      "obs": "Agente de chat/SAR e executor de investigações por hipóteses, ambos com ferramentas sobre o SQLite."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-4",
+      "rotulo": "Console React",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/main.tsx",
+          "linha": 7,
+          "linha_fim": null,
+          "trecho": "createRoot(document.getElementById('root')!).render(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/main.tsx#L7",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/App.tsx",
+          "linha": 48,
+          "linha_fim": null,
+          "trecho": "<Route path=\"/alerts/:id\" element={<CaseDetail />} />",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/App.tsx#L48",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "frontend/src/main.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/pages/CaseDetail.tsx"
+        ]
+      },
+      "obs": "Interface web com fila de alertas, detalhe do caso, investigações, datasets e configurações."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-5",
+      "rotulo": "Dashboard Streamlit",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/Home.py",
+          "linha": 12,
+          "linha_fim": null,
+          "trecho": "st.set_page_config(page_title=\"Varda — Monitor de Fraude\", layout=\"wide\")",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/Home.py#L12",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "run_demo.sh",
+          "linha": 51,
+          "linha_fim": null,
+          "trecho": "ENTRY=\"app/Home.py\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/run_demo.sh#L51",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/Home.py",
+          "app/pages/2_Case_Detail.py",
+          "app/chat.py"
+        ]
+      },
+      "obs": "Segunda interface, iniciada pelo run_demo.sh, que também aciona o agente."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-6",
+      "rotulo": "Integrações e agendador",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/mentions.py",
+          "linha": 465,
+          "linha_fim": null,
+          "trecho": "def handle_mention(source: str, text: str, requester: dict | None = None,",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/mentions.py#L465",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/scheduler.py",
+          "linha": 28,
+          "linha_fim": null,
+          "trecho": "def run_due(now: datetime | None = None) -> int:",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/scheduler.py#L28",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/integrations/notify.py",
+          "linha": 156,
+          "linha_fim": null,
+          "trecho": "def deliver_report(conn, report: dict, channel: str,",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/integrations/notify.py#L156",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/integrations/mentions.py",
+          "app/integrations/socket_mode.py",
+          "app/integrations/scheduler.py",
+          "app/integrations/notify.py"
+        ]
+      },
+      "obs": "Recebe menções do Slack, agenda investigações recorrentes e entrega relatórios por Slack ou Resend."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:componente-7",
+      "rotulo": "Persistência SQLite e datasets",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "app/appdb.py",
+          "linha": 18,
+          "linha_fim": null,
+          "trecho": "APP_DB_PATH = ROOT / \"data\" / \"varda_app.db\"",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/appdb.py#L18",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/db.py",
+          "linha": 116,
+          "linha_fim": null,
+          "trecho": "def ensure_db(",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/db.py#L116",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/datasets.py",
+          "linha": 249,
+          "linha_fim": null,
+          "trecho": "def _materialize(conn, slug: str, movements: list[dict], accounts: list[dict],",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/datasets.py#L249",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "lista": [
+          "app/db.py",
+          "app/appdb.py",
+          "app/datasets.py"
+        ]
+      },
+      "obs": "Mantém bases analíticas por dataset e uma base operacional separada para investigações, usuários e integrações."
+    },
+    {
+      "tipo": "item",
+      "id": "leitor:diferenca_arquitetura-1",
+      "rotulo": "Diferença entre a arquitetura descrita e a encontrada",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "formulario",
+          "caminho": "descricao.md",
+          "linha": 23,
+          "linha_fim": null,
+          "trecho": "o motivo técnico explicado em linguagem natural e um relatório pronto.",
+          "link": null,
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "frontend/src/pages/CaseDetail.tsx",
+          "linha": 751,
+          "linha_fim": null,
+          "trecho": "onClick={generateSar}",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/frontend/src/pages/CaseDetail.tsx#L751",
+          "conferida": "conferidor"
+        },
+        {
+          "tipo": "arquivo",
+          "caminho": "app/detect.py",
+          "linha": 87,
+          "linha_fim": null,
+          "trecho": "summary=summary,",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/app/detect.py#L87",
+          "conferida": "conferidor"
+        }
+      ],
+      "valor": {
+        "tabela": {
+          "colunas": [
+            "descrito",
+            "encontrado"
+          ],
+          "linhas": [
+            [
+              "O formulário descreve que cada caso da fila já vem com a rede desenhada, o motivo técnico e um relatório pronto.",
+              "O relatório SAR do caso é gerado sob demanda pelo botão \"Gerar relatório SAR\"; os detectores gravam o alerta com um resumo de texto, sem relatório."
+            ]
+          ]
+        }
+      },
+      "sinal": true
+    }
+  ],
+  "higiene": [
+    {
+      "tipo": "item",
+      "id": "segredos:nenhum",
+      "rotulo": "Nenhum segredo encontrado pelos padrões da varredura",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:readme",
+      "rotulo": "README",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 1,
+          "linha_fim": null,
+          "trecho": "# varda",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L1",
+          "conferida": "script"
+        }
+      ],
+      "valor": "README.md, 215 linhas"
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:instrucoes",
+      "rotulo": "Instruções de execução no README",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": [
+        {
+          "tipo": "arquivo",
+          "caminho": "README.md",
+          "linha": 5,
+          "linha_fim": null,
+          "trecho": "## Getting started",
+          "link": "https://github.com/h4vismat/varda/blob/ae15d5a00e69e9bd1b7195326e48849335420047/README.md#L5",
+          "conferida": "script"
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:descricao",
+      "rotulo": "Descrição do projeto no formulário",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:video",
+      "rotulo": "Vídeo no formulário",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    },
+    {
+      "tipo": "item",
+      "id": "submissao:demo",
+      "rotulo": "Link da demo no formulário",
+      "estado": {
+        "estado": "verificado"
+      },
+      "evidencias": []
+    }
+  ],
+  "nao_verificado": [
+    {
+      "rotulo": "The console supports OAuth sign-in — **Google** and **GitHub** — with a session\ncookie (`varda_session`, 30 days, httponly).",
+      "motivo": "Os botões de Google e GitHub abrem as páginas de login dos provedores; sem conta de terceiro, o login e o cookie de sessão não foram verificados.",
+      "causa": "bloqueio_externo"
+    },
+    {
+      "rotulo": "Abra /investigations e inicie uma investigação",
+      "motivo": "A tela exige login por Google ou GitHub, e o teste não dispõe de conta de terceiro.",
+      "causa": "bloqueio_externo"
+    },
+    {
+      "rotulo": "Abra /investigations/<id> e leia as hipóteses, a linha do tempo de passos e o relatório",
+      "motivo": "Depende de login por Google ou GitHub, e o teste não dispõe de conta de terceiro.",
+      "causa": "bloqueio_externo"
+    },
+    {
+      "rotulo": "Login por Google ou GitHub",
+      "motivo": "O console no endereço testado pede login por um desses provedores, e a descrição enviada não traz credenciais de teste. Investigações, alertas e as demais telas internas não foram testadas.",
+      "causa": "bloqueio_externo"
+    }
+  ],
+  "descartados": {
+    "total": 0,
+    "motivos": {}
+  }
+}
